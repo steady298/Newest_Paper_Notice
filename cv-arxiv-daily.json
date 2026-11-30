@@ -1781,7 +1781,7 @@
     "2611.07548": {
       "date": "2026-11-05",
       "title_en": "Sharp Minimum-Rate Guarantees for Power-Based Discrete RIS Design",
-      "title_cn": "基于功率的离散智能反射面设计的精确最小速率保证",
+      "title_cn": "基于功率的离散RIS设计的严格最小速率保证",
       "author": "Hernan X. Cordova",
       "paper_id": "2611.07548v1",
       "paper_url": "http://arxiv.org/abs/2611.07548v1"
@@ -1789,7 +1789,7 @@
     "2611.05796": {
       "date": "2026-11-04",
       "title_en": "Optimization of Joint Beamforming in RIS-aided Multi-carrier and Multi-user MIMO Systems",
-      "title_cn": "智能反射面辅助多载波多用户MIMO系统中的联合波束赋形优化",
+      "title_cn": "RIS辅助多载波多用户MIMO系统中的联合波束赋形优化",
       "author": "Nuwan Balasuriya",
       "paper_id": "2611.05796v1",
       "paper_url": "http://arxiv.org/abs/2611.05796v1"
@@ -1797,7 +1797,7 @@
     "2611.03047": {
       "date": "2026-11-02",
       "title_en": "Deep Reinforcement Learning for BD-RIS-Assisted Multi-UAV RSMA Communications",
-      "title_cn": "超对角智能反射面辅助多无人机速率分裂多址通信的深度强化学习",
+      "title_cn": "用于BD-RIS辅助多无人机速率分裂多址接入通信的深度强化学习",
       "author": "Aamer Mohamed Huroon",
       "paper_id": "2611.03047v1",
       "paper_url": "http://arxiv.org/abs/2611.03047v1"
@@ -1805,7 +1805,7 @@
     "2611.02894": {
       "date": "2026-11-02",
       "title_en": "Customizing Wireless Channels via Intelligent Reflecting Surfaces: Feasibility, Fundamental Limits, and Constructive Design",
-      "title_cn": "通过智能反射面定制无线信道：可行性、基本限制和建设性设计",
+      "title_cn": "通过智能反射面定制无线信道：可行性、基本极限与构造性设计",
       "author": "Xiyuan Liu",
       "paper_id": "2611.02894v1",
       "paper_url": "http://arxiv.org/abs/2611.02894v1"
@@ -1813,7 +1813,7 @@
     "2611.02662": {
       "date": "2026-11-02",
       "title_en": "S-R3: Secure and Robust RIS-Assisted RSMA under Finite-Resolution Phase Shifts",
-      "title_cn": "S-R3：有限分辨率相移下安全鲁棒的智能反射面辅助速率分裂多址",
+      "title_cn": "S-R3：有限分辨率相移下的安全鲁棒RIS辅助速率分裂多址接入",
       "author": "Ibrahima Sory Diallo",
       "paper_id": "2611.02662v1",
       "paper_url": "http://arxiv.org/abs/2611.02662v1"
@@ -1821,7 +1821,7 @@
     "2611.20665": {
       "date": "2026-11-16",
       "title_en": "SiGMA: Site-Grounded Multi-Modal ISAC Data Generation for Environment-Aware Communications",
-      "title_cn": "SiGMA：面向环境感知通信的基于站点的多模态一体化感知与通信数据生成",
+      "title_cn": "SiGMA：用于环境感知通信的现场多模态感知与通信一体化数据生成",
       "author": "Yijie Bian",
       "paper_id": "2611.20665v1",
       "paper_url": "http://arxiv.org/abs/2611.20665v1"
@@ -1829,7 +1829,7 @@
     "2611.20492": {
       "date": "2026-11-16",
       "title_en": "Weighted Sum-Rate Optimization of Near-Field STAR-RIS-Aided ISAC Systems Under Hardware Impairments",
-      "title_cn": "硬件损伤下近场同传同反智能反射面辅助一体化感知与通信系统的加权和速率优化",
+      "title_cn": "硬件损伤下近场同传同反智能反射面辅助感知与通信一体化系统的加权和速率优化",
       "author": "Huy T. Nguyen",
       "paper_id": "2611.20492v1",
       "paper_url": "http://arxiv.org/abs/2611.20492v1"
@@ -1837,7 +1837,7 @@
     "2611.19309": {
       "date": "2026-11-14",
       "title_en": "Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs",
-      "title_cn": "混合智能反射面中节能安全近场一体化感知与通信的有源元件配置",
+      "title_cn": "采用混合智能反射面的节能安全近场感知与通信一体化有源元件配置",
       "author": "Ling Zhuang",
       "paper_id": "2611.19309v1",
       "paper_url": "http://arxiv.org/abs/2611.19309v1"
@@ -1845,7 +1845,7 @@
     "2611.19169": {
       "date": "2026-11-14",
       "title_en": "Towards Self-Organizing Channel Coding in 6G-Enabled IoT Networks: Trends, Cognitive Architectures, and Open Challenges",
-      "title_cn": "面向6G使能物联网中的自组织信道编码：趋势、认知架构和开放挑战",
+      "title_cn": "面向6G赋能物联网中的自组织信道编码：趋势、认知架构与开放挑战",
       "author": "M. Moazam Azeem",
       "paper_id": "2611.19169v1",
       "paper_url": "http://arxiv.org/abs/2611.19169v1"
@@ -1853,7 +1853,7 @@
     "2611.17907": {
       "date": "2026-11-13",
       "title_en": "Game-Theoretic Analysis of RIS-Assisted Challenge-Response PLA - Part II: Partial Channel Knowledge",
-      "title_cn": "智能反射面辅助挑战-响应式物理层认证的博弈论分析 - 第二部分：部分信道知识",
+      "title_cn": "RIS辅助挑战-响应物理层认证的博弈论分析 - 第二部分：部分信道知识",
       "author": "Anna V. Guglielmi",
       "paper_id": "2611.17907v1",
       "paper_url": "http://arxiv.org/abs/2611.17907v1"
@@ -1861,7 +1861,7 @@
     "2611.17803": {
       "date": "2026-11-13",
       "title_en": "Resource Management and Trajectory Optimization for UAV-IRS Assisted Maritime Edge Computing Networks",
-      "title_cn": "无人机智能反射面辅助海事边缘计算网络的资源管理与轨迹优化",
+      "title_cn": "无人机-智能反射面辅助海事边缘计算网络的资源管理与轨迹优化",
       "author": "Chaoyue Zhang",
       "paper_id": "2611.17803v1",
       "paper_url": "http://arxiv.org/abs/2611.17803v1"
@@ -1869,7 +1869,7 @@
     "2611.17666": {
       "date": "2026-11-13",
       "title_en": "Brain-inspired Beam Selection for mmWave RIS Communication",
-      "title_cn": "毫米波智能反射面通信中的仿脑波束选择",
+      "title_cn": "毫米波RIS通信中的仿脑波束选择",
       "author": "Aris Karampelas Timotijevic",
       "paper_id": "2611.17666v1",
       "paper_url": "http://arxiv.org/abs/2611.17666v1"
@@ -1877,7 +1877,7 @@
     "2611.16557": {
       "date": "2026-11-12",
       "title_en": "Game-Theoretic Analysis of RIS-Assisted Challenge-Response PLA - Part I: Perfect Channel Knowledge",
-      "title_cn": "智能反射面辅助挑战-响应式物理层认证的博弈论分析 - 第一部分：完美信道知识",
+      "title_cn": "RIS辅助挑战-响应物理层认证的博弈论分析 - 第一部分：完美信道知识",
       "author": "Anna V. Guglielmi",
       "paper_id": "2611.16557v1",
       "paper_url": "http://arxiv.org/abs/2611.16557v1"
@@ -1885,7 +1885,7 @@
     "2611.16110": {
       "date": "2026-11-11",
       "title_en": "Harnessing Environmental Scatterers for Endogenous Target Covertness in 6G ISAC: A New Paradigm for Sensing Security",
-      "title_cn": "6G一体化感知与通信中利用环境散射体实现内生目标隐蔽性：感知安全的新范式",
+      "title_cn": "在6G感知与通信一体化中利用环境散射体实现内生目标隐蔽性：一种感知安全的新范式",
       "author": "Yifan Zhang",
       "paper_id": "2611.16110v1",
       "paper_url": "http://arxiv.org/abs/2611.16110v1"
@@ -1893,7 +1893,7 @@
     "2611.15503": {
       "date": "2026-11-11",
       "title_en": "A Tutorial on Infrastructure Self-Calibration for Radio-Based Indoor Positioning",
-      "title_cn": "基于无线电的室内定位中基础设施自校准的教程",
+      "title_cn": "关于基于无线电的室内定位基础设施自校准的教程",
       "author": "Paul Schwarzbach",
       "paper_id": "2611.15503v1",
       "paper_url": "http://arxiv.org/abs/2611.15503v1"
@@ -1901,7 +1901,7 @@
     "2611.10814": {
       "date": "2026-11-07",
       "title_en": "A Bussgang-based Latent Lifting Method: Discrete RIS Channel Estimation and Beamforming",
-      "title_cn": "一种基于Bussgang的潜在提升方法：离散智能反射面信道估计与波束赋形",
+      "title_cn": "一种基于Bussgang的潜在提升方法：离散RIS信道估计与波束赋形",
       "author": "Mintaek Oh",
       "paper_id": "2611.10814v1",
       "paper_url": "http://arxiv.org/abs/2611.10814v1"
@@ -1909,7 +1909,7 @@
     "2611.10589": {
       "date": "2026-11-07",
       "title_en": "Intelligent Reflecting Surface for ISAC: From Beamforming to Joint Design With Surface Orientation",
-      "title_cn": "用于一体化感知与通信的智能反射面：从波束赋形到与表面朝向的联合设计",
+      "title_cn": "用于感知与通信一体化的智能反射面：从波束赋形到表面方向联合设计",
       "author": "Qiaoyan Peng",
       "paper_id": "2611.10589v1",
       "paper_url": "http://arxiv.org/abs/2611.10589v1"
@@ -1917,7 +1917,7 @@
     "2611.10569": {
       "date": "2026-11-07",
       "title_en": "Learning-Assisted Beamforming Optimization for Hybrid XL-RIS-Aided Communication",
-      "title_cn": "学习辅助的混合超大智能反射面辅助通信波束赋形优化",
+      "title_cn": "混合超大智能反射面辅助通信中的学习辅助波束赋形优化",
       "author": "Awuni Mohammed Abdul-Razak",
       "paper_id": "2611.10569v1",
       "paper_url": "http://arxiv.org/abs/2611.10569v1"
@@ -1925,7 +1925,7 @@
     "2611.32849": {
       "date": "2026-11-24",
       "title_en": "QoS-Constrained Sum-Rate Maximization in RIS-Assisted Pinching-Antenna NOMA Systems",
-      "title_cn": "智能反射面辅助夹持天线非正交多址系统中服务质量受限的和速率最大化",
+      "title_cn": "RIS辅助夹持天线非正交多址系统中服务质量约束的和速率最大化",
       "author": "Lütfullah Özkan",
       "paper_id": "2611.32849v1",
       "paper_url": "http://arxiv.org/abs/2611.32849v1"
@@ -1933,7 +1933,7 @@
     "2611.27813": {
       "date": "2026-11-20",
       "title_en": "A Dual-Mode Protocol for Space-Time-Coding Metasurfaces in OFDM ISAC Systems",
-      "title_cn": "正交频分复用一体化感知与通信系统中空时编码超表面的一种双模协议",
+      "title_cn": "正交频分复用感知与通信一体化系统中时空编码超表面的一种双模协议",
       "author": "Donatella Darsena",
       "paper_id": "2611.27813v1",
       "paper_url": "http://arxiv.org/abs/2611.27813v1"
@@ -1941,7 +1941,7 @@
     "2611.26742": {
       "date": "2026-11-19",
       "title_en": "DNN-Assisted Deterministic Policy Learning for Adaptive IRS-NOMA-OWC Networks",
-      "title_cn": "深度神经网络辅助的自适应智能反射面非正交多址光无线通信网络确定性策略学习",
+      "title_cn": "深度神经网络辅助的自适应智能反射面-非正交多址-光无线通信网络确定性策略学习",
       "author": "Ahrar N. Hamad",
       "paper_id": "2611.26742v1",
       "paper_url": "http://arxiv.org/abs/2611.26742v1"
@@ -1949,7 +1949,7 @@
     "2611.25556": {
       "date": "2026-11-19",
       "title_en": "An LLM-Orchestrated Agent Framework for CKM-Assisted Network Deployment Optimization",
-      "title_cn": "一种大语言模型编排的信道知识图辅助网络部署优化代理框架",
+      "title_cn": "一种用于信道知识图辅助网络部署优化的大语言模型编排智能体框架",
       "author": "Yilong Chen",
       "paper_id": "2611.25556v1",
       "paper_url": "http://arxiv.org/abs/2611.25556v1"
@@ -1965,7 +1965,7 @@
     "2611.23724": {
       "date": "2026-11-18",
       "title_en": "Towards Environment-Aware 6G Network Planning: An Any-to-Any Channel Knowledge Map Approach",
-      "title_cn": "面向环境感知的6G网络规划：一种端到端信道知识图方法",
+      "title_cn": "面向环境感知的6G网络规划：一种任意到任意信道知识图方法",
       "author": "Yilong Chen",
       "paper_id": "2611.23724v1",
       "paper_url": "http://arxiv.org/abs/2611.23724v1"
@@ -1973,7 +1973,7 @@
     "2611.34243": {
       "date": "2026-11-25",
       "title_en": "On the Grouping-based RIS-aided Multi-user Networks: A Graph Theoretic Approach",
-      "title_cn": "基于分组的智能反射面辅助多用户网络：一种图论方法",
+      "title_cn": "关于基于分组的RIS辅助多用户网络：一种图论方法",
       "author": "Udit Raj",
       "paper_id": "2611.34243v1",
       "paper_url": "http://arxiv.org/abs/2611.34243v1"
@@ -1981,18 +1981,34 @@
     "2611.33986": {
       "date": "2026-11-25",
       "title_en": "Certified Outage Bounds for RIS-Assisted NOMA with Source-Side Thermal Energy Harvesting",
-      "title_cn": "智能反射面辅助非正交多址中带源端热能收集的认证中断界限",
+      "title_cn": "源端热能收集RIS辅助非正交多址的认证中断界限",
       "author": "Victor Rabiet",
-      "paper_id": "2611.33986v1",
-      "paper_url": "http://arxiv.org/abs/2611.33986v1"
+      "paper_id": "2611.33986v2",
+      "paper_url": "http://arxiv.org/abs/2611.33986v2"
     },
     "2611.33773": {
       "date": "2026-11-25",
       "title_en": "Robust Adaptive Channel Estimation for RIS-Assisted mmWave Massive MIMO via a Stochastic Shannon Entropy Criterion",
-      "title_cn": "基于随机香农熵准则的智能反射面辅助毫米波大规模MIMO鲁棒自适应信道估计",
+      "title_cn": "基于随机香农熵准则的RIS辅助毫米波大规模MIMO鲁棒自适应信道估计",
       "author": "Mojtaba Hajiabadi",
       "paper_id": "2611.33773v1",
       "paper_url": "http://arxiv.org/abs/2611.33773v1"
+    },
+    "2611.36859": {
+      "date": "2026-11-27",
+      "title_en": "FRIS-Empowered Wireless Networks: Joint Port-Phase Design for Outage-Capacity Synergy",
+      "title_cn": "FRIS赋能的无线网络：中断-容量协同的端口-相位联合设计",
+      "author": "Hong-Bae Jeon",
+      "paper_id": "2611.36859v1",
+      "paper_url": "http://arxiv.org/abs/2611.36859v1"
+    },
+    "2611.35990": {
+      "date": "2026-11-26",
+      "title_en": "Certified Covertness Without Warden CSI in STAR-RIS-Assisted RSMA Massive MIMO: Closed-Form and DRL-Based Designs",
+      "title_cn": "无监管者信道状态信息下STAR-RIS辅助RSMA大规模MIMO的认证隐蔽性：闭式解与基于深度强化学习的设计",
+      "author": "Pham Quang Minh",
+      "paper_id": "2611.35990v1",
+      "paper_url": "http://arxiv.org/abs/2611.35990v1"
     }
   }
 }
