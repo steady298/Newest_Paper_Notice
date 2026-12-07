@@ -1,6 +1,6 @@
 # 曲面RIS 论文追踪
 
-**最后更新**: 2026年12月04日
+**最后更新**: 2026年12月07日
 
 本文档自动追踪 arXiv 上关于曲面RIS相关领域的最新论文。
 
@@ -39,41 +39,41 @@
 
 | 发布日期 | 论文标题 | 第一作者 | PDF链接 |
 |:--------|:---------|:---------|:--------|
-|2026-12-03|[LEO-Assisted UAV-RIS Networks for Resilient Post-Disaster FR3 Communications](http://arxiv.org/abs/2612.06062v1)<br/>*面向灾后高鲁棒性FR3通信的低轨卫星辅助无人机-智能反射表面网络*|Muddasir Rahim. Irfan Azam et.al.|[2612.06062v1](http://arxiv.org/abs/2612.06062v1)|
-|2026-12-03|[On the Closed-Form (Un-)Solvability of RIS Capacity Optimization in MISO/SIMO](http://arxiv.org/abs/2612.05518v1)<br/>*关于MISO/SIMO中智能反射表面容量优化闭式（无）解性的研究*|Juan Vidal Alegría et.al.|[2612.05518v1](http://arxiv.org/abs/2612.05518v1)|
-|2026-12-03|[Jack of All Trades, Master of What? When and Where RISs Prevail or Fail](http://arxiv.org/abs/2612.05366v1)<br/>*博多而不精，精于何道？智能反射表面何时何地优势尽显或遭遇失效*|Aymen Khaleel et.al.|[2612.05366v1](http://arxiv.org/abs/2612.05366v1)|
+|2026-12-03|[LEO-Assisted UAV-RIS Networks for Resilient Post-Disaster FR3 Communications](http://arxiv.org/abs/2612.06062v1)<br/>*面向灾后高鲁棒性FR3通信的低轨卫星辅助无人机-智能反射面网络*|Muddasir Rahim. Irfan Azam et.al.|[2612.06062v1](http://arxiv.org/abs/2612.06062v1)|
+|2026-12-03|[On the Closed-Form (Un-)Solvability of RIS Capacity Optimization in MISO/SIMO](http://arxiv.org/abs/2612.05518v1)<br/>*关于MISO/SIMO中智能反射面容量优化闭式（无/可）解性的研究*|Juan Vidal Alegría et.al.|[2612.05518v1](http://arxiv.org/abs/2612.05518v1)|
+|2026-12-03|[Jack of All Trades, Master of What? When and Where RISs Prevail or Fail](http://arxiv.org/abs/2612.05366v1)<br/>*博大而精深？智能反射面何时何地优势显著或遭遇失效*|Aymen Khaleel et.al.|[2612.05366v1](http://arxiv.org/abs/2612.05366v1)|
 |2026-12-03|[A Survey on Optical Wireless Integrated Sensing and Communication](http://arxiv.org/abs/2612.05110v1)<br/>*光无线集成感知与通信综述*|Chen Chen et.al.|[2612.05110v1](http://arxiv.org/abs/2612.05110v1)|
-|2026-12-02|[SIC-Constrained Max-Min Beamforming for Cooperative Double-RIS Downlink NOMA](http://arxiv.org/abs/2612.03435v1)<br/>*面向协作双智能反射表面下行NOMA的SIC约束最大-最小波束成形*|Chabalala S. Chabalala et.al.|[2612.03435v1](http://arxiv.org/abs/2612.03435v1)|
-|2026-12-01|[Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks](http://arxiv.org/abs/2612.01265v1)<br/>*基于流体强化学习的智能反射表面赋能无线网络波束跟踪*|Vasileios Kouvakis et.al.|[2612.01265v1](http://arxiv.org/abs/2612.01265v1)|
+|2026-12-02|[SIC-Constrained Max-Min Beamforming for Cooperative Double-RIS Downlink NOMA](http://arxiv.org/abs/2612.03435v1)<br/>*协同双智能反射面下行非正交多址接入中基于串行干扰消除约束的最大-最小波束成形*|Chabalala S. Chabalala et.al.|[2612.03435v1](http://arxiv.org/abs/2612.03435v1)|
+|2026-12-01|[Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks](http://arxiv.org/abs/2612.01265v1)<br/>*基于液体强化学习的智能反射面赋能无线网络波束追踪*|Vasileios Kouvakis et.al.|[2612.01265v1](http://arxiv.org/abs/2612.01265v1)|
 
 ### 2026年11月
 
 | 发布日期 | 论文标题 | 第一作者 | PDF链接 |
 |:--------|:---------|:---------|:--------|
-|2026-11-30|[Movable-Element STAR-RIS and Rate-Splitting Multiple Access for Wideband Terahertz Industrial IoT Networks](http://arxiv.org/abs/2611.41069v1)<br/>*面向宽带太赫兹工业物联网网络的移动单元超表面智能反射面与速率分割多址接入*|Wali Ullah Khan et.al.|[2611.41069v1](http://arxiv.org/abs/2611.41069v1)|
-|2026-11-30|[Physics Informed Digital Twin for RIS-assisted Wireless Communication System](http://arxiv.org/abs/2611.40380v1)<br/>*面向智能反射表面辅助无线通信系统的物理信息数字孪生*|Qiaojian Han et.al.|[2611.40380v1](http://arxiv.org/abs/2611.40380v1)|
-|2026-11-30|[Physics-Informed Electromagnetic Modeling of Hardware-Impaired Reconfigurable Intelligent Surfaces](http://arxiv.org/abs/2611.40352v1)<br/>*硬件损伤可重构智能反射表面的物理信息电磁建模*|Qiaojian Han et.al.|[2611.40352v1](http://arxiv.org/abs/2611.40352v1)|
+|2026-11-30|[Movable-Element STAR-RIS and Rate-Splitting Multiple Access for Wideband Terahertz Industrial IoT Networks](http://arxiv.org/abs/2611.41069v1)<br/>*宽带太赫兹工业物联网网络中可移动单元同步透射反射智能反射面与速率分裂多址接入*|Wali Ullah Khan et.al.|[2611.41069v1](http://arxiv.org/abs/2611.41069v1)|
+|2026-11-30|[Physics Informed Digital Twin for RIS-assisted Wireless Communication System](http://arxiv.org/abs/2611.40380v1)<br/>*智能反射面辅助无线通信系统的物理信息数字孪生*|Qiaojian Han et.al.|[2611.40380v1](http://arxiv.org/abs/2611.40380v1)|
+|2026-11-30|[Physics-Informed Electromagnetic Modeling of Hardware-Impaired Reconfigurable Intelligent Surfaces](http://arxiv.org/abs/2611.40352v1)<br/>*硬件损伤可智能反射面的物理信息电磁建模*|Qiaojian Han et.al.|[2611.40352v1](http://arxiv.org/abs/2611.40352v1)|
 |2026-11-30|[Clock-Variable Discrete Simulated Bifurcation: A GPU Algorithm for Large-Scale Discrete-Phase Optimization](http://arxiv.org/abs/2611.40314v1)<br/>*时变离散模拟分岔：用于大规模离散相位优化的GPU算法*|Yaocheng Chen et.al.|[2611.40314v1](http://arxiv.org/abs/2611.40314v1)|
-|2026-11-27|[FRIS-Empowered Wireless Networks: Joint Port-Phase Design for Outage-Capacity Synergy](http://arxiv.org/abs/2611.36859v1)<br/>*柔性智能反射表面赋能无线网络：面向中断-容量协同的联合端口-相位设计*|Hong-Bae Jeon et.al.|[2611.36859v1](http://arxiv.org/abs/2611.36859v1)|
-|2026-11-27|[Performance Optimization of a RIS-Assisted PLC-RF-UOWC System with Imperfect CSI](http://arxiv.org/abs/2611.37594v1)<br/>*存在不完美CSI的智能反射表面辅助电力线通信-射频-水下无线光通信系统性能优化*|Md. Ibrahim et.al.|[2611.37594v1](http://arxiv.org/abs/2611.37594v1)|
-|2026-11-26|[Certified Covertness Without Warden CSI in STAR-RIS-Assisted RSMA Massive MIMO: Closed-Form and DRL-Based Designs](http://arxiv.org/abs/2611.35990v1)<br/>*STAR-RIS辅助RSMA大规模MIMO中无窃听者CSI的认证隐蔽性：闭式与深度强化学习设计*|Pham Quang Minh et.al.|[2611.35990v1](http://arxiv.org/abs/2611.35990v1)|
-|2026-11-25|[On the Grouping-based RIS-aided Multi-user Networks: A Graph Theoretic Approach](http://arxiv.org/abs/2611.34243v1)<br/>*基于分组的智能反射表面辅助多用户网络：图论方法*|Udit Raj et.al.|[2611.34243v1](http://arxiv.org/abs/2611.34243v1)|
-|2026-11-25|[Certified Outage Bounds for RIS-Assisted NOMA with Source-Side Thermal Energy Harvesting](http://arxiv.org/abs/2611.33986v2)<br/>*具备源端热能量收集的智能反射表面辅助NOMA认证中断界限*|Victor Rabiet et.al.|[2611.33986v2](http://arxiv.org/abs/2611.33986v2)|
-|2026-11-25|[Robust Adaptive Channel Estimation for RIS-Assisted mmWave Massive MIMO via a Stochastic Shannon Entropy Criterion](http://arxiv.org/abs/2611.33773v1)<br/>*基于随机香农熵准则的智能反射表面辅助毫米波大规模MIMO鲁棒自适应信道估计*|Mojtaba Hajiabadi et.al.|[2611.33773v1](http://arxiv.org/abs/2611.33773v1)|
-|2026-11-24|[QoS-Constrained Sum-Rate Maximization in RIS-Assisted Pinching-Antenna NOMA Systems](http://arxiv.org/abs/2611.32849v1)<br/>*智能反射表面辅助捏合天线NOMA系统中的QoS约束和速率最大化*|Lütfullah Özkan et.al.|[2611.32849v1](http://arxiv.org/abs/2611.32849v1)|
-|2026-11-20|[A Dual-Mode Protocol for Space-Time-Coding Metasurfaces in OFDM ISAC Systems](http://arxiv.org/abs/2611.27813v1)<br/>*OFDM ISAC系统中时空编码超表面的双模协议*|Donatella Darsena et.al.|[2611.27813v1](http://arxiv.org/abs/2611.27813v1)|
-|2026-11-19|[DNN-Assisted Deterministic Policy Learning for Adaptive IRS-NOMA-OWC Networks](http://arxiv.org/abs/2611.26742v1)<br/>*DNN辅助的自适应IRS-NOMA-OWC网络确定性策略学习*|Ahrar N. Hamad et.al.|[2611.26742v1](http://arxiv.org/abs/2611.26742v1)|
-|2026-11-19|[An LLM-Orchestrated Agent Framework for CKM-Assisted Network Deployment Optimization](http://arxiv.org/abs/2611.25556v1)<br/>*面向CKM辅助网络部署优化的LLM编排智能体框架*|Yilong Chen et.al.|[2611.25556v1](http://arxiv.org/abs/2611.25556v1)|
+|2026-11-27|[FRIS-Empowered Wireless Networks: Joint Port-Phase Design for Outage-Capacity Synergy](http://arxiv.org/abs/2611.36859v1)<br/>*柔性智能反射面赋能无线网络：面向中断-容量协同的联合端口-相位设计*|Hong-Bae Jeon et.al.|[2611.36859v1](http://arxiv.org/abs/2611.36859v1)|
+|2026-11-27|[Performance Optimization of a RIS-Assisted PLC-RF-UOWC System with Imperfect CSI](http://arxiv.org/abs/2611.37594v1)<br/>*存在不完美信道状态信息时智能反射面辅助电力线通信-射频-水下光无线通信系统的性能优化*|Md. Ibrahim et.al.|[2611.37594v1](http://arxiv.org/abs/2611.37594v1)|
+|2026-11-26|[Certified Covertness Without Warden CSI in STAR-RIS-Assisted RSMA Massive MIMO: Closed-Form and DRL-Based Designs](http://arxiv.org/abs/2611.35990v1)<br/>*STAR-RIS辅助RSMA大规模MIMO中无窃听者CSI的可证明隐蔽性：闭式和深度强化学习设计*|Pham Quang Minh et.al.|[2611.35990v1](http://arxiv.org/abs/2611.35990v1)|
+|2026-11-25|[On the Grouping-based RIS-aided Multi-user Networks: A Graph Theoretic Approach](http://arxiv.org/abs/2611.34243v1)<br/>*基于分组的智能反射面辅助多用户网络：图论方法*|Udit Raj et.al.|[2611.34243v1](http://arxiv.org/abs/2611.34243v1)|
+|2026-11-25|[Certified Outage Bounds for RIS-Assisted NOMA with Source-Side Thermal Energy Harvesting](http://arxiv.org/abs/2611.33986v2)<br/>*具有源端热能量收集的智能反射面辅助非正交多址接入的可证明中断界*|Victor Rabiet et.al.|[2611.33986v2](http://arxiv.org/abs/2611.33986v2)|
+|2026-11-25|[Robust Adaptive Channel Estimation for RIS-Assisted mmWave Massive MIMO via a Stochastic Shannon Entropy Criterion](http://arxiv.org/abs/2611.33773v1)<br/>*基于随机香农熵准则的智能反射面辅助毫米波大规模MIMO鲁棒自适应信道估计*|Mojtaba Hajiabadi et.al.|[2611.33773v1](http://arxiv.org/abs/2611.33773v1)|
+|2026-11-24|[QoS-Constrained Sum-Rate Maximization in RIS-Assisted Pinching-Antenna NOMA Systems](http://arxiv.org/abs/2611.32849v1)<br/>*智能反射面辅助夹收天线非正交多址接入系统中服务质量约束的和速率最大化*|Lütfullah Özkan et.al.|[2611.32849v1](http://arxiv.org/abs/2611.32849v1)|
+|2026-11-20|[A Dual-Mode Protocol for Space-Time-Coding Metasurfaces in OFDM ISAC Systems](http://arxiv.org/abs/2611.27813v1)<br/>*OFDM集成sensing与通信系统中时空编码超表面的双模协议*|Donatella Darsena et.al.|[2611.27813v1](http://arxiv.org/abs/2611.27813v1)|
+|2026-11-19|[DNN-Assisted Deterministic Policy Learning for Adaptive IRS-NOMA-OWC Networks](http://arxiv.org/abs/2611.26742v1)<br/>*深度神经网络辅助的自适应IRS-NOMA-OWC网络确定性策略学习*|Ahrar N. Hamad et.al.|[2611.26742v1](http://arxiv.org/abs/2611.26742v1)|
+|2026-11-19|[An LLM-Orchestrated Agent Framework for CKM-Assisted Network Deployment Optimization](http://arxiv.org/abs/2611.25556v1)<br/>*用于CKM辅助网络部署优化的LLM编排智能体框架*|Yilong Chen et.al.|[2611.25556v1](http://arxiv.org/abs/2611.25556v1)|
 |2026-11-18|[SFiD: Self-Supervised Fitness-Driven Optimization for Next-Generation Networking](http://arxiv.org/abs/2611.23802v1)<br/>*SFiD：面向下一代网络的自监督适应度驱动优化*|Kalpesh K. Patel et.al.|[2611.23802v1](http://arxiv.org/abs/2611.23802v1)|
-|2026-11-18|[Towards Environment-Aware 6G Network Planning: An Any-to-Any Channel Knowledge Map Approach](http://arxiv.org/abs/2611.23724v1)<br/>*迈向环境感知的6G网络规划：一种任意到任意的信道知识图谱方法*|Yilong Chen et.al.|[2611.23724v1](http://arxiv.org/abs/2611.23724v1)|
-|2026-11-16|[SiGMA: Site-Grounded Multi-Modal ISAC Data Generation for Environment-Aware Communications](http://arxiv.org/abs/2611.20665v1)<br/>*SiGMA：面向环境感知通信的场域多模态ISAC数据生成*|Yijie Bian et.al.|[2611.20665v1](http://arxiv.org/abs/2611.20665v1)|
+|2026-11-18|[Towards Environment-Aware 6G Network Planning: An Any-to-Any Channel Knowledge Map Approach](http://arxiv.org/abs/2611.23724v1)<br/>*迈向环境感知6G网络规划：一种任意到任意的信道知识图谱方法*|Yilong Chen et.al.|[2611.23724v1](http://arxiv.org/abs/2611.23724v1)|
+|2026-11-16|[SiGMA: Site-Grounded Multi-Modal ISAC Data Generation for Environment-Aware Communications](http://arxiv.org/abs/2611.20665v1)<br/>*SiGMA：面向环境感知通信的场域接地多模态ISAC数据生成*|Yijie Bian et.al.|[2611.20665v1](http://arxiv.org/abs/2611.20665v1)|
 |2026-11-16|[Weighted Sum-Rate Optimization of Near-Field STAR-RIS-Aided ISAC Systems Under Hardware Impairments](http://arxiv.org/abs/2611.20492v1)<br/>*硬件损伤下近场STAR-RIS辅助ISAC系统的加权和速率优化*|Huy T. Nguyen et.al.|[2611.20492v1](http://arxiv.org/abs/2611.20492v1)|
-|2026-11-14|[Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs](http://arxiv.org/abs/2611.19309v1)<br/>*采用混合智能反射表面的节能安全近场ISAC主动单元配置*|Ling Zhuang et.al.|[2611.19309v1](http://arxiv.org/abs/2611.19309v1)|
-|2026-11-14|[Towards Self-Organizing Channel Coding in 6G-Enabled IoT Networks: Trends, Cognitive Architectures, and Open Challenges](http://arxiv.org/abs/2611.19169v1)<br/>*迈向6G物联网网络中的自组织信道编码：趋势、认知架构与公开挑战*|M. Moazam Azeem et.al.|[2611.19169v1](http://arxiv.org/abs/2611.19169v1)|
-|2026-11-13|[Game-Theoretic Analysis of RIS-Assisted Challenge-Response PLA - Part II: Partial Channel Knowledge](http://arxiv.org/abs/2611.17907v1)<br/>*智能反射表面辅助问答物理层认证的博弈论分析——第二部分：部分信道知识*|Anna V. Guglielmi et.al.|[2611.17907v1](http://arxiv.org/abs/2611.17907v1)|
-|2026-11-13|[Resource Management and Trajectory Optimization for UAV-IRS Assisted Maritime Edge Computing Networks](http://arxiv.org/abs/2611.17803v1)<br/>*无人机-智能反射面辅助海上边缘计算网络的资源管理与轨迹优化*|Chaoyue Zhang et.al.|[2611.17803v1](http://arxiv.org/abs/2611.17803v1)|
-|2026-11-13|[Brain-inspired Beam Selection for mmWave RIS Communication](http://arxiv.org/abs/2611.17666v1)<br/>*面向毫米波智能反射表面通信的类脑波束选择*|Aris Karampelas Timotijevic et.al.|[2611.17666v1](http://arxiv.org/abs/2611.17666v1)|
-|2026-11-12|[Game-Theoretic Analysis of RIS-Assisted Challenge-Response PLA - Part I: Perfect Channel Knowledge](http://arxiv.org/abs/2611.16557v1)<br/>*智能反射表面辅助问答物理层认证的博弈论分析——第一部分：完美信道知识*|Anna V. Guglielmi et.al.|[2611.16557v1](http://arxiv.org/abs/2611.16557v1)|
+|2026-11-14|[Active-Element Configuration for Energy-Efficient Secure Near-Field ISAC With Hybrid RISs](http://arxiv.org/abs/2611.19309v1)<br/>*采用混合智能反射面的能效安全近场ISAC的主动单元配置*|Ling Zhuang et.al.|[2611.19309v1](http://arxiv.org/abs/2611.19309v1)|
+|2026-11-14|[Towards Self-Organizing Channel Coding in 6G-Enabled IoT Networks: Trends, Cognitive Architectures, and Open Challenges](http://arxiv.org/abs/2611.19169v1)<br/>*迈向6G赋能物联网网络中的自组织信道编码：趋势、认知架构与开放性挑战*|M. Moazam Azeem et.al.|[2611.19169v1](http://arxiv.org/abs/2611.19169v1)|
+|2026-11-13|[Game-Theoretic Analysis of RIS-Assisted Challenge-Response PLA - Part II: Partial Channel Knowledge](http://arxiv.org/abs/2611.17907v1)<br/>*智能反射面辅助的质询-响应物理层认证博弈论分析——第二部分：部分信道知识*|Anna V. Guglielmi et.al.|[2611.17907v1](http://arxiv.org/abs/2611.17907v1)|
+|2026-11-13|[Resource Management and Trajectory Optimization for UAV-IRS Assisted Maritime Edge Computing Networks](http://arxiv.org/abs/2611.17803v1)<br/>*无人机-智能反射面辅助的海事边缘计算网络资源管理与轨迹优化*|Chaoyue Zhang et.al.|[2611.17803v1](http://arxiv.org/abs/2611.17803v1)|
+|2026-11-13|[Brain-inspired Beam Selection for mmWave RIS Communication](http://arxiv.org/abs/2611.17666v1)<br/>*毫米波智能反射面通信的类脑波束选择*|Aris Karampelas Timotijevic et.al.|[2611.17666v1](http://arxiv.org/abs/2611.17666v1)|
+|2026-11-12|[Game-Theoretic Analysis of RIS-Assisted Challenge-Response PLA - Part I: Perfect Channel Knowledge](http://arxiv.org/abs/2611.16557v1)<br/>*智能反射面辅助的质询-响应物理层认证博弈论分析——第一部分：完美信道知识*|Anna V. Guglielmi et.al.|[2611.16557v1](http://arxiv.org/abs/2611.16557v1)|
 |2026-11-11|[Harnessing Environmental Scatterers for Endogenous Target Covertness in 6G ISAC: A New Paradigm for Sensing Security](http://arxiv.org/abs/2611.16110v1)<br/>*在6G ISAC中利用环境散射体实现内源性目标隐蔽性：感知安全的新范式*|Yifan Zhang et.al.|[2611.16110v1](http://arxiv.org/abs/2611.16110v1)|
 |2026-11-11|[A Tutorial on Infrastructure Self-Calibration for Radio-Based Indoor Positioning](http://arxiv.org/abs/2611.15503v1)<br/>*基于无线电的室内定位基础设施自校准教程*|Paul Schwarzbach et.al.|[2611.15503v1](http://arxiv.org/abs/2611.15503v1)|
 |2026-11-07|[A Bussgang-based Latent Lifting Method: Discrete RIS Channel Estimation and Beamforming](http://arxiv.org/abs/2611.10814v1)<br/>*基于Bussgang的潜空间提升方法：离散RIS信道估计与波束成形*|Mintaek Oh et.al.|[2611.10814v1](http://arxiv.org/abs/2611.10814v1)|
