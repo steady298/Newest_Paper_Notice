@@ -1821,7 +1821,7 @@
     "2611.20665": {
       "date": "2026-11-16",
       "title_en": "SiGMA: Site-Grounded Multi-Modal ISAC Data Generation for Environment-Aware Communications",
-      "title_cn": "SiGMA：面向环境感知通信的场域接地多模态ISAC数据生成",
+      "title_cn": "SiGMA：面向环境感知通信的场地接地多模态感知通信一体化数据生成",
       "author": "Yijie Bian",
       "paper_id": "2611.20665v1",
       "paper_url": "http://arxiv.org/abs/2611.20665v1"
@@ -1925,7 +1925,7 @@
     "2611.32849": {
       "date": "2026-11-24",
       "title_en": "QoS-Constrained Sum-Rate Maximization in RIS-Assisted Pinching-Antenna NOMA Systems",
-      "title_cn": "智能反射面辅助夹收天线非正交多址接入系统中服务质量约束的和速率最大化",
+      "title_cn": "智能反射面辅助夹紧天线非正交多址接入系统中服务质量约束的和速率最大化",
       "author": "Lütfullah Özkan",
       "paper_id": "2611.32849v1",
       "paper_url": "http://arxiv.org/abs/2611.32849v1"
@@ -1933,7 +1933,7 @@
     "2611.27813": {
       "date": "2026-11-20",
       "title_en": "A Dual-Mode Protocol for Space-Time-Coding Metasurfaces in OFDM ISAC Systems",
-      "title_cn": "OFDM集成sensing与通信系统中时空编码超表面的双模协议",
+      "title_cn": "正交频分复用感知通信一体化系统中时空编码超表面的双模协议",
       "author": "Donatella Darsena",
       "paper_id": "2611.27813v1",
       "paper_url": "http://arxiv.org/abs/2611.27813v1"
@@ -1941,7 +1941,7 @@
     "2611.26742": {
       "date": "2026-11-19",
       "title_en": "DNN-Assisted Deterministic Policy Learning for Adaptive IRS-NOMA-OWC Networks",
-      "title_cn": "深度神经网络辅助的自适应IRS-NOMA-OWC网络确定性策略学习",
+      "title_cn": "深度神经网络辅助的自适应智能反射面-非正交多址接入-光无线通信网络确定性策略学习",
       "author": "Ahrar N. Hamad",
       "paper_id": "2611.26742v1",
       "paper_url": "http://arxiv.org/abs/2611.26742v1"
@@ -1949,7 +1949,7 @@
     "2611.25556": {
       "date": "2026-11-19",
       "title_en": "An LLM-Orchestrated Agent Framework for CKM-Assisted Network Deployment Optimization",
-      "title_cn": "用于CKM辅助网络部署优化的LLM编排智能体框架",
+      "title_cn": "面向信道知识图谱辅助网络部署优化的的大语言模型编排智能体框架",
       "author": "Yilong Chen",
       "paper_id": "2611.25556v1",
       "paper_url": "http://arxiv.org/abs/2611.25556v1"
@@ -1973,7 +1973,7 @@
     "2611.34243": {
       "date": "2026-11-25",
       "title_en": "On the Grouping-based RIS-aided Multi-user Networks: A Graph Theoretic Approach",
-      "title_cn": "基于分组的智能反射面辅助多用户网络：图论方法",
+      "title_cn": "基于分组的智能反射面辅助多用户网络研究：图论方法",
       "author": "Udit Raj",
       "paper_id": "2611.34243v1",
       "paper_url": "http://arxiv.org/abs/2611.34243v1"
@@ -1981,7 +1981,7 @@
     "2611.33986": {
       "date": "2026-11-25",
       "title_en": "Certified Outage Bounds for RIS-Assisted NOMA with Source-Side Thermal Energy Harvesting",
-      "title_cn": "具有源端热能量收集的智能反射面辅助非正交多址接入的可证明中断界",
+      "title_cn": "具源端热能量采集的智能反射面辅助非正交多址接入的认证中断界限",
       "author": "Victor Rabiet",
       "paper_id": "2611.33986v2",
       "paper_url": "http://arxiv.org/abs/2611.33986v2"
@@ -1989,7 +1989,7 @@
     "2611.33773": {
       "date": "2026-11-25",
       "title_en": "Robust Adaptive Channel Estimation for RIS-Assisted mmWave Massive MIMO via a Stochastic Shannon Entropy Criterion",
-      "title_cn": "基于随机香农熵准则的智能反射面辅助毫米波大规模MIMO鲁棒自适应信道估计",
+      "title_cn": "基于随机香农熵准则的智能反射面辅助毫米波大规模多输入多输出鲁棒自适应信道估计",
       "author": "Mojtaba Hajiabadi",
       "paper_id": "2611.33773v1",
       "paper_url": "http://arxiv.org/abs/2611.33773v1"
@@ -1997,7 +1997,7 @@
     "2611.36859": {
       "date": "2026-11-27",
       "title_en": "FRIS-Empowered Wireless Networks: Joint Port-Phase Design for Outage-Capacity Synergy",
-      "title_cn": "柔性智能反射面赋能无线网络：面向中断-容量协同的联合端口-相位设计",
+      "title_cn": "全向智能反射面赋能无线网络：面向中断-容量协同的联合端口-相位设计",
       "author": "Hong-Bae Jeon",
       "paper_id": "2611.36859v1",
       "paper_url": "http://arxiv.org/abs/2611.36859v1"
@@ -2005,7 +2005,7 @@
     "2611.35990": {
       "date": "2026-11-26",
       "title_en": "Certified Covertness Without Warden CSI in STAR-RIS-Assisted RSMA Massive MIMO: Closed-Form and DRL-Based Designs",
-      "title_cn": "STAR-RIS辅助RSMA大规模MIMO中无窃听者CSI的可证明隐蔽性：闭式和深度强化学习设计",
+      "title_cn": "星型智能反射面辅助速率分割多址接入大规模多输入多输出中无窃听者信道状态信息的认证隐蔽性：解析与深度强化学习设计",
       "author": "Pham Quang Minh",
       "paper_id": "2611.35990v1",
       "paper_url": "http://arxiv.org/abs/2611.35990v1"
@@ -2013,7 +2013,7 @@
     "2612.03435": {
       "date": "2026-12-02",
       "title_en": "SIC-Constrained Max-Min Beamforming for Cooperative Double-RIS Downlink NOMA",
-      "title_cn": "协同双智能反射面下行非正交多址接入中基于串行干扰消除约束的最大-最小波束成形",
+      "title_cn": "合作式双智能反射面下行非正交多址接入中基于串行干扰消除约束的最大-最小波束成形",
       "author": "Chabalala S. Chabalala",
       "paper_id": "2612.03435v1",
       "paper_url": "http://arxiv.org/abs/2612.03435v1"
@@ -2021,7 +2021,7 @@
     "2612.01265": {
       "date": "2026-12-01",
       "title_en": "Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks",
-      "title_cn": "基于液体强化学习的智能反射面赋能无线网络波束追踪",
+      "title_cn": "智能反射面赋能无线网络中基于液体强化学习的波束跟踪",
       "author": "Vasileios Kouvakis",
       "paper_id": "2612.01265v1",
       "paper_url": "http://arxiv.org/abs/2612.01265v1"
@@ -2029,7 +2029,7 @@
     "2611.41069": {
       "date": "2026-11-30",
       "title_en": "Movable-Element STAR-RIS and Rate-Splitting Multiple Access for Wideband Terahertz Industrial IoT Networks",
-      "title_cn": "宽带太赫兹工业物联网网络中可移动单元同步透射反射智能反射面与速率分裂多址接入",
+      "title_cn": "面向宽带太赫兹工业物联网的可动单元同步透射反射智能反射面与速率分割多址接入",
       "author": "Wali Ullah Khan",
       "paper_id": "2611.41069v1",
       "paper_url": "http://arxiv.org/abs/2611.41069v1"
@@ -2037,7 +2037,7 @@
     "2611.40380": {
       "date": "2026-11-30",
       "title_en": "Physics Informed Digital Twin for RIS-assisted Wireless Communication System",
-      "title_cn": "智能反射面辅助无线通信系统的物理信息数字孪生",
+      "title_cn": "面向智能反射面辅助无线通信系统的物理信息数字孪生",
       "author": "Qiaojian Han",
       "paper_id": "2611.40380v1",
       "paper_url": "http://arxiv.org/abs/2611.40380v1"
@@ -2045,7 +2045,7 @@
     "2611.40352": {
       "date": "2026-11-30",
       "title_en": "Physics-Informed Electromagnetic Modeling of Hardware-Impaired Reconfigurable Intelligent Surfaces",
-      "title_cn": "硬件损伤可智能反射面的物理信息电磁建模",
+      "title_cn": "硬件损伤可重构智能反射面的物理信息电磁建模",
       "author": "Qiaojian Han",
       "paper_id": "2611.40352v1",
       "paper_url": "http://arxiv.org/abs/2611.40352v1"
@@ -2053,7 +2053,7 @@
     "2611.40314": {
       "date": "2026-11-30",
       "title_en": "Clock-Variable Discrete Simulated Bifurcation: A GPU Algorithm for Large-Scale Discrete-Phase Optimization",
-      "title_cn": "时变离散模拟分岔：用于大规模离散相位优化的GPU算法",
+      "title_cn": "时变离散模拟分岔：用于大规模离散相位优化的图形处理器算法",
       "author": "Yaocheng Chen",
       "paper_id": "2611.40314v1",
       "paper_url": "http://arxiv.org/abs/2611.40314v1"
@@ -2061,7 +2061,7 @@
     "2611.37594": {
       "date": "2026-11-27",
       "title_en": "Performance Optimization of a RIS-Assisted PLC-RF-UOWC System with Imperfect CSI",
-      "title_cn": "存在不完美信道状态信息时智能反射面辅助电力线通信-射频-水下光无线通信系统的性能优化",
+      "title_cn": "信道状态信息不完美下智能反射面辅助电力线-射频-水下光无线通信系统的性能优化",
       "author": "Md. Ibrahim",
       "paper_id": "2611.37594v1",
       "paper_url": "http://arxiv.org/abs/2611.37594v1"
@@ -2069,7 +2069,7 @@
     "2612.06062": {
       "date": "2026-12-03",
       "title_en": "LEO-Assisted UAV-RIS Networks for Resilient Post-Disaster FR3 Communications",
-      "title_cn": "面向灾后高鲁棒性FR3通信的低轨卫星辅助无人机-智能反射面网络",
+      "title_cn": "面向灾后韧性FR3通信的低轨卫星辅助无人机智能反射面网络",
       "author": "Muddasir Rahim. Irfan Azam",
       "paper_id": "2612.06062v1",
       "paper_url": "http://arxiv.org/abs/2612.06062v1"
@@ -2077,7 +2077,7 @@
     "2612.05518": {
       "date": "2026-12-03",
       "title_en": "On the Closed-Form (Un-)Solvability of RIS Capacity Optimization in MISO/SIMO",
-      "title_cn": "关于MISO/SIMO中智能反射面容量优化闭式（无/可）解性的研究",
+      "title_cn": "关于多输入单输出/单输入多输出系统中智能反射面容量优化解析解的可解性与不可解性",
       "author": "Juan Vidal Alegría",
       "paper_id": "2612.05518v1",
       "paper_url": "http://arxiv.org/abs/2612.05518v1"
@@ -2085,7 +2085,7 @@
     "2612.05366": {
       "date": "2026-12-03",
       "title_en": "Jack of All Trades, Master of What? When and Where RISs Prevail or Fail",
-      "title_cn": "博大而精深？智能反射面何时何地优势显著或遭遇失效",
+      "title_cn": "博而不精，专精何方？智能反射面何时何地优势凸显或遭遇失效",
       "author": "Aymen Khaleel",
       "paper_id": "2612.05366v1",
       "paper_url": "http://arxiv.org/abs/2612.05366v1"
@@ -2093,10 +2093,66 @@
     "2612.05110": {
       "date": "2026-12-03",
       "title_en": "A Survey on Optical Wireless Integrated Sensing and Communication",
-      "title_cn": "光无线集成感知与通信综述",
+      "title_cn": "光无线感知与通信一体化综述",
       "author": "Chen Chen",
       "paper_id": "2612.05110v1",
       "paper_url": "http://arxiv.org/abs/2612.05110v1"
+    },
+    "2612.11640": {
+      "date": "2026-12-07",
+      "title_en": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
+      "title_cn": "协作多点传输网络中联合无人机轨迹、主动智能反射面配置与功率控制的深度强化学习",
+      "author": "Muhammad Iqbal",
+      "paper_id": "2612.11640v1",
+      "paper_url": "http://arxiv.org/abs/2612.11640v1"
+    },
+    "2612.10903": {
+      "date": "2026-12-07",
+      "title_en": "Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation",
+      "title_cn": "面向可扩展毫米波智能反射面分配的生成式轨迹预测与关系图强化学习",
+      "author": "Martin Mark Zan",
+      "paper_id": "2612.10903v1",
+      "paper_url": "http://arxiv.org/abs/2612.10903v1"
+    },
+    "2612.09788": {
+      "date": "2026-12-06",
+      "title_en": "Quantum XL-MIMO With RIS-Synthesized Local Oscillators for Near-Field Range-Angle ISAC",
+      "title_cn": "采用智能反射面合成本振的量子超大规模多输入多输出近场距离-角度感知通信一体化",
+      "author": "Muhammad Shoaib Ayub",
+      "paper_id": "2612.09788v1",
+      "paper_url": "http://arxiv.org/abs/2612.09788v1"
+    },
+    "2612.09623": {
+      "date": "2026-12-06",
+      "title_en": "Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation",
+      "title_cn": "基于可扩展分解的无线通信量子优化：算法与评估",
+      "author": "Gan Zheng",
+      "paper_id": "2612.09623v1",
+      "paper_url": "http://arxiv.org/abs/2612.09623v1"
+    },
+    "2612.08820": {
+      "date": "2026-12-05",
+      "title_en": "Joint TDoA/RSS Localization With Multiple RISs Under Gain Uncertainty",
+      "title_cn": "增益不确定性下基于多智能反射面的到达时间差/接收信号强度联合定位",
+      "author": "Parham Moshashaei",
+      "paper_id": "2612.08820v1",
+      "paper_url": "http://arxiv.org/abs/2612.08820v1"
+    },
+    "2612.08709": {
+      "date": "2026-12-05",
+      "title_en": "Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink",
+      "title_cn": "智能反射面辅助6G车联网侧行链路的距离感知太赫兹频谱与多径调度",
+      "author": "Zisheng Gong",
+      "paper_id": "2612.08709v1",
+      "paper_url": "http://arxiv.org/abs/2612.08709v1"
+    },
+    "2612.08085": {
+      "date": "2026-11-17",
+      "title_en": "Finite-Blocklength URLLC Beamforming for Full-Duplex LEO Satellite Systems with Non-Reciprocal BD-RIS",
+      "title_cn": "具有非互易基带智能反射面的全双工低轨卫星系统有限块长超高可靠低时延通信波束成形",
+      "author": "Muhammad Shoaib Ayub",
+      "paper_id": "2612.08085v1",
+      "paper_url": "http://arxiv.org/abs/2612.08085v1"
     }
   }
 }
