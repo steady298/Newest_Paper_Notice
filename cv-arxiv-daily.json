@@ -2013,7 +2013,7 @@
     "2612.03435": {
       "date": "2026-12-02",
       "title_en": "SIC-Constrained Max-Min Beamforming for Cooperative Double-RIS Downlink NOMA",
-      "title_cn": "协作双RIS下行NOMA中受SIC约束的最大-最小波束成形",
+      "title_cn": "合作双RIS下行NOMA中受SIC约束的最大-最小波束赋形",
       "author": "Chabalala S. Chabalala",
       "paper_id": "2612.03435v1",
       "paper_url": "http://arxiv.org/abs/2612.03435v1"
@@ -2021,7 +2021,7 @@
     "2612.01265": {
       "date": "2026-12-01",
       "title_en": "Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks",
-      "title_cn": "RIS赋能无线网络中基于流体强化学习的波束追踪",
+      "title_cn": "基于流体强化学习的RIS赋能无线网络波束跟踪",
       "author": "Vasileios Kouvakis",
       "paper_id": "2612.01265v1",
       "paper_url": "http://arxiv.org/abs/2612.01265v1"
@@ -2069,7 +2069,7 @@
     "2612.06062": {
       "date": "2026-12-03",
       "title_en": "LEO-Assisted UAV-RIS Networks for Resilient Post-Disaster FR3 Communications",
-      "title_cn": "用于弹性灾后FR3通信的低轨卫星辅助无人机-RIS网络",
+      "title_cn": "用于灾后韧性FR3通信的低轨卫星辅助无人机-RIS网络",
       "author": "Muddasir Rahim. Irfan Azam",
       "paper_id": "2612.06062v1",
       "paper_url": "http://arxiv.org/abs/2612.06062v1"
@@ -2077,7 +2077,7 @@
     "2612.05518": {
       "date": "2026-12-03",
       "title_en": "On the Closed-Form (Un-)Solvability of RIS Capacity Optimization in MISO/SIMO",
-      "title_cn": "关于MISO/SIMO中RIS容量优化闭式（无）解性的研究",
+      "title_cn": "关于MISO/SIMO中RIS容量优化闭式（无）解性的探讨",
       "author": "Juan Vidal Alegría",
       "paper_id": "2612.05518v1",
       "paper_url": "http://arxiv.org/abs/2612.05518v1"
@@ -2085,7 +2085,7 @@
     "2612.05366": {
       "date": "2026-12-03",
       "title_en": "Jack of All Trades, Master of What? When and Where RISs Prevail or Fail",
-      "title_cn": "百般通无一精？RIS何时何地胜出或失败",
+      "title_cn": "博多精而无所专，还是专精一艺？RIS何时何地胜出或失效",
       "author": "Aymen Khaleel",
       "paper_id": "2612.05366v1",
       "paper_url": "http://arxiv.org/abs/2612.05366v1"
@@ -2093,7 +2093,7 @@
     "2612.05110": {
       "date": "2026-12-03",
       "title_en": "A Survey on Optical Wireless Integrated Sensing and Communication",
-      "title_cn": "光无线集成sensing与通信综述",
+      "title_cn": "光无线集成感知与通信综述",
       "author": "Chen Chen",
       "paper_id": "2612.05110v1",
       "paper_url": "http://arxiv.org/abs/2612.05110v1"
@@ -2101,7 +2101,7 @@
     "2612.11640": {
       "date": "2026-12-07",
       "title_en": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
-      "title_cn": "CoMP网络中用于联合无人机轨迹、有源RIS配置与功率控制的深度强化学习",
+      "title_cn": "CoMP网络中联合无人机轨迹、主动RIS配置和功率控制的深度强化学习",
       "author": "Muhammad Iqbal",
       "paper_id": "2612.11640v1",
       "paper_url": "http://arxiv.org/abs/2612.11640v1"
@@ -2117,7 +2117,7 @@
     "2612.09788": {
       "date": "2026-12-06",
       "title_en": "Quantum XL-MIMO With RIS-Synthesized Local Oscillators for Near-Field Range-Angle ISAC",
-      "title_cn": "采用RIS合成本振用于近场距离-角度ISAC的量子超大规模MIMO",
+      "title_cn": "采用RIS合成本振用于近场距离-角度ISAC的量子XL-MIMO",
       "author": "Muhammad Shoaib Ayub",
       "paper_id": "2612.09788v1",
       "paper_url": "http://arxiv.org/abs/2612.09788v1"
@@ -2133,7 +2133,7 @@
     "2612.08820": {
       "date": "2026-12-05",
       "title_en": "Joint TDoA/RSS Localization With Multiple RISs Under Gain Uncertainty",
-      "title_cn": "增益不确定性下多RIS联合TDoA/RSS定位",
+      "title_cn": "增益不确定性下基于多RIS的联合TDoA/RSS定位",
       "author": "Parham Moshashaei",
       "paper_id": "2612.08820v1",
       "paper_url": "http://arxiv.org/abs/2612.08820v1"
@@ -2141,7 +2141,7 @@
     "2612.08709": {
       "date": "2026-12-05",
       "title_en": "Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink",
-      "title_cn": "面向RIS辅助6G V2X侧行链路的距离感知太赫兹频谱与多径调度",
+      "title_cn": "面向RIS辅助6G V2X侧链路的距离感知太赫兹频谱与多径调度",
       "author": "Zisheng Gong",
       "paper_id": "2612.08709v1",
       "paper_url": "http://arxiv.org/abs/2612.08709v1"
@@ -2157,7 +2157,7 @@
     "2612.22213": {
       "date": "2026-12-14",
       "title_en": "Cramér-Rao Bound-Aware Deformation Optimization for Flexible Intelligent Metasurfaces in Integrated Sensing and Communications",
-      "title_cn": "面向集成传感与通信中柔性智能超表面的克拉美-罗界感知形变优化",
+      "title_cn": "集成感知与通信中柔性智能超表面的克拉美-罗界感知形变优化",
       "author": "Pedro H. C. de Souza",
       "paper_id": "2612.22213v1",
       "paper_url": "http://arxiv.org/abs/2612.22213v1"
@@ -2165,7 +2165,7 @@
     "2612.21434": {
       "date": "2026-12-14",
       "title_en": "Information capacity of bounded electromagnetic environments from Maxwell's equations",
-      "title_cn": "基于麦克斯韦方程组的有界电磁环境信息容量",
+      "title_cn": "从麦克斯韦方程组看有界电磁环境的信息容量",
       "author": "Jie Zhang",
       "paper_id": "2612.21434v1",
       "paper_url": "http://arxiv.org/abs/2612.21434v1"
@@ -2173,7 +2173,7 @@
     "2612.20997": {
       "date": "2026-12-13",
       "title_en": "Energy-Efficient LEO Satellite-RIS Communications via Joint DoA Tracking and Eclipse-Aware Control",
-      "title_cn": "通过联合DoA追踪与日食感知控制的能效星地低轨卫星-RIS通信",
+      "title_cn": "通过联合DoA跟踪和日食感知控制的节能低轨卫星-RIS通信",
       "author": "Keyvan Aghababaiyan",
       "paper_id": "2612.20997v1",
       "paper_url": "http://arxiv.org/abs/2612.20997v1"
@@ -2181,7 +2181,7 @@
     "2612.15405": {
       "date": "2026-12-09",
       "title_en": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
-      "title_cn": "关于RIS辅助空中神经网络计算的物理可仿真性",
+      "title_cn": "关于RIS辅助的空中神经网络计算的物理可模拟性",
       "author": "Mohamed Seif",
       "paper_id": "2612.15405v1",
       "paper_url": "http://arxiv.org/abs/2612.15405v1"
@@ -2197,7 +2197,7 @@
     "2612.26495": {
       "date": "2026-12-16",
       "title_en": "Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing",
-      "title_cn": "针对恶意RIS欺骗的物理层认证条件ACGAN",
+      "title_cn": "抵御恶意RIS欺骗的物理层认证条件ACGAN",
       "author": "Amira Bendaimi",
       "paper_id": "2612.26495v1",
       "paper_url": "http://arxiv.org/abs/2612.26495v1"
@@ -2205,7 +2205,7 @@
     "2612.27685": {
       "date": "2026-12-17",
       "title_en": "Foldable Reconfigurable Intelligent Surface for Full-Space Beamforming",
-      "title_cn": "用于全空间波束成形的可折叠智能超表面",
+      "title_cn": "用于全空间波束赋形的可折叠可重构智能表面",
       "author": "Ye Yuan",
       "paper_id": "2612.27685v1",
       "paper_url": "http://arxiv.org/abs/2612.27685v1"
@@ -2221,7 +2221,7 @@
     "2612.27306": {
       "date": "2026-12-16",
       "title_en": "Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks",
-      "title_cn": "多RIS辅助的集成sensing与通信网络性能分析",
+      "title_cn": "多RIS辅助的集成感知与通信网络性能分析",
       "author": "Ran Tao",
       "paper_id": "2612.27306v1",
       "paper_url": "http://arxiv.org/abs/2612.27306v1"
@@ -2229,7 +2229,7 @@
     "2612.33698": {
       "date": "2026-12-20",
       "title_en": "Satellite-Direct-to-Smartphone Connectivity: Evolution, Enablers, and Agentic-AI Orchestration",
-      "title_cn": "卫星直接连接智能手机：演进、赋能技术与智能体AI编排",
+      "title_cn": "卫星直连智能手机通信：演进、赋能技术与智能体AI编排",
       "author": "Afsoon Alidadi Shamsabadi",
       "paper_id": "2612.33698v1",
       "paper_url": "http://arxiv.org/abs/2612.33698v1"
@@ -2237,10 +2237,34 @@
     "2612.29941": {
       "date": "2026-12-18",
       "title_en": "Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach",
-      "title_cn": "流体天线系统与有源RIS能协助SWIPT吗？一种联合优化方法",
+      "title_cn": "流体天线系统与主动RIS能否辅助SWIPT？一种联合优化方法",
       "author": "Zhenguan Wu",
       "paper_id": "2612.29941v1",
       "paper_url": "http://arxiv.org/abs/2612.29941v1"
+    },
+    "2612.36076": {
+      "date": "2026-12-22",
+      "title_en": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
+      "title_cn": "结合冲突感知的可重构智能表面免授权近场定位",
+      "author": "Tahmid Zaman Tahi",
+      "paper_id": "2612.36076v1",
+      "paper_url": "http://arxiv.org/abs/2612.36076v1"
+    },
+    "2612.35251": {
+      "date": "2026-12-21",
+      "title_en": "Space-Wave-to-Surface-Wave Coupling for Conformal Wave Transport: Part II - Physical Realization and Experimental Validation",
+      "title_cn": "共形波传输的空间波到表面波耦合：第二部分——物理实现与实验验证",
+      "author": "Shaofan Xu",
+      "paper_id": "2612.35251v1",
+      "paper_url": "http://arxiv.org/abs/2612.35251v1"
+    },
+    "2612.34672": {
+      "date": "2026-12-21",
+      "title_en": "Cloud-Aware RIS-Assisted Coordinated FSO-RF Satellite Connectivity: Feasibility and Network Optimization",
+      "title_cn": "云感知RIS辅助的协同FSO-RF卫星连通性：可行性与网络优化",
+      "author": "Yishan Tan",
+      "paper_id": "2612.34672v1",
+      "paper_url": "http://arxiv.org/abs/2612.34672v1"
     }
   }
 }
