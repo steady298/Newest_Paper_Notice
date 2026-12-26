@@ -1,6 +1,8 @@
 """
 arXiv相关工具函数：论文获取、过滤等
 """
+import time
+
 import arxiv
 from config import TRANSLATION_AVAILABLE, GEMINI_API_KEY
 from translation import translate_titles_batch
@@ -70,6 +72,26 @@ def is_relevant_paper(title, abstract, keywords):
     
     return is_relevant
 
+def _fetch_arxiv_results(search_engine, max_attempts=3):
+    """
+    拉取 arXiv 搜索结果，网络/API 异常时退避重试。
+    @return: list - 结果列表；重试后仍失败返回 None
+    """
+    # delay_seconds/num_retries 让 arxiv 库自身先做限速与重试，
+    # 外层再兜一层，避免 429/超时直接让整个工作流失败。
+    client = arxiv.Client(page_size=50, delay_seconds=5.0, num_retries=5)
+    for attempt in range(1, max_attempts + 1):
+        try:
+            return list(client.results(search_engine))
+        except (arxiv.ArxivError, ConnectionError, TimeoutError, OSError) as e:
+            print(f"arXiv fetch failed (attempt {attempt}/{max_attempts}): {e}")
+            if attempt < max_attempts:
+                wait_seconds = 30 * attempt
+                print(f"Retrying in {wait_seconds} seconds...")
+                time.sleep(wait_seconds)
+    print("arXiv fetch failed after all retries, skipping this update.")
+    return None
+
 def get_daily_papers(topic, query="reconfigurable intelligent surface", max_results=50, filter_relevant=True, limit=30):
     """
     获取每日论文
@@ -83,9 +105,6 @@ def get_daily_papers(topic, query="reconfigurable intelligent surface", max_resu
     content = dict() 
     papers_list = []
     
-    # arxiv 2.x API: 使用 Client 对象
-    client = arxiv.Client()
-    
     search_engine = arxiv.Search(
         query=query,
         max_results=max_results,
@@ -95,8 +114,11 @@ def get_daily_papers(topic, query="reconfigurable intelligent surface", max_resu
     relevant_keywords = ["reconfigurable intelligent surface", "RIS", "IRS", 
                          "intelligent reflecting surface", "metasurface"]
     
-    # arxiv 2.x: client.results(search) 替代 search.results()
-    for result in client.results(search_engine):
+    results = _fetch_arxiv_results(search_engine)
+    if results is None:
+        return None
+
+    for result in results:
         paper_id = result.get_short_id()
         paper_title = result.title
         paper_url = result.entry_id

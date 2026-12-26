@@ -2,6 +2,7 @@
 主程序：RIS（智能超表面）论文追踪
 """
 import os
+import sys
 import json
 from arxiv_utils import get_daily_papers
 from data_processing import update_json_file, json_to_md, json_to_html, compare_papers
@@ -30,6 +31,9 @@ if __name__ == "__main__":
     for topic, keyword in keywords.items():
         print("Keyword: " + topic)
         data = get_daily_papers(topic, query=keyword, max_results=50, filter_relevant=True, limit=30)
+        if data is None:
+            print("arXiv is unavailable right now, skipping this run.")
+            sys.exit(0)
         data_collector.append(data)
         print(f"Found {len(data[topic])} relevant papers for {topic}\n")
 
