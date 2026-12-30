@@ -2101,7 +2101,7 @@
     "2612.11640": {
       "date": "2026-12-07",
       "title_en": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
-      "title_cn": "CoMP网络中联合无人机轨迹、有源RIS配置和功率控制的深度强化学习",
+      "title_cn": "CoMP网络中联合UAV轨迹、主动RIS配置与功率控制的深度强化学习",
       "author": "Muhammad Iqbal",
       "paper_id": "2612.11640v1",
       "paper_url": "http://arxiv.org/abs/2612.11640v1"
@@ -2109,7 +2109,7 @@
     "2612.10903": {
       "date": "2026-12-07",
       "title_en": "Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation",
-      "title_cn": "用于可扩展毫米波RIS分配的生成式轨迹预测与关系图强化学习",
+      "title_cn": "可扩展毫米波RIS分配的生成式轨迹预测与关系图强化学习",
       "author": "Martin Mark Zan",
       "paper_id": "2612.10903v1",
       "paper_url": "http://arxiv.org/abs/2612.10903v1"
@@ -2117,7 +2117,7 @@
     "2612.09788": {
       "date": "2026-12-06",
       "title_en": "Quantum XL-MIMO With RIS-Synthesized Local Oscillators for Near-Field Range-Angle ISAC",
-      "title_cn": "采用RIS合成本振用于近场距离-角度ISAC的量子XL-MIMO",
+      "title_cn": "采用RIS合成本振用于近场距离-角度ISAC的量子超大规模MIMO",
       "author": "Muhammad Shoaib Ayub",
       "paper_id": "2612.09788v1",
       "paper_url": "http://arxiv.org/abs/2612.09788v1"
@@ -2133,7 +2133,7 @@
     "2612.08820": {
       "date": "2026-12-05",
       "title_en": "Joint TDoA/RSS Localization With Multiple RISs Under Gain Uncertainty",
-      "title_cn": "增益不确定性下基于多RIS的联合TDoA/RSS定位",
+      "title_cn": "增益不确定性下基于多RIS的到达时间差/接收信号强度联合定位",
       "author": "Parham Moshashaei",
       "paper_id": "2612.08820v1",
       "paper_url": "http://arxiv.org/abs/2612.08820v1"
@@ -2141,7 +2141,7 @@
     "2612.08709": {
       "date": "2026-12-05",
       "title_en": "Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink",
-      "title_cn": "RIS辅助6G V2X侧链路的距离感知太赫兹频谱与多径调度",
+      "title_cn": "RIS辅助6G V2X侧行链路的距离感知太赫兹频谱与多径调度",
       "author": "Zisheng Gong",
       "paper_id": "2612.08709v1",
       "paper_url": "http://arxiv.org/abs/2612.08709v1"
@@ -2157,7 +2157,7 @@
     "2612.22213": {
       "date": "2026-12-14",
       "title_en": "Cramér-Rao Bound-Aware Deformation Optimization for Flexible Intelligent Metasurfaces in Integrated Sensing and Communications",
-      "title_cn": "集成传感与通信中面向克拉美-罗界感知形变优化的柔性智能超表面",
+      "title_cn": "集成感知与通信中面向克拉美-罗界感知的柔性智能超表面形变优化",
       "author": "Pedro H. C. de Souza",
       "paper_id": "2612.22213v2",
       "paper_url": "http://arxiv.org/abs/2612.22213v2"
@@ -2181,7 +2181,7 @@
     "2612.15405": {
       "date": "2026-12-09",
       "title_en": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
-      "title_cn": "关于RIS辅助空中神经网络计算的物理可模拟性",
+      "title_cn": "论RIS辅助的空中神经网络计算的物理可模拟性",
       "author": "Mohamed Seif",
       "paper_id": "2612.15405v1",
       "paper_url": "http://arxiv.org/abs/2612.15405v1"
@@ -2189,7 +2189,7 @@
     "2612.12230": {
       "date": "2026-12-08",
       "title_en": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
-      "title_cn": "从可重构智能表面到可重构全息表面：未来无线网络的全面综述",
+      "title_cn": "从可重构智能超表面到可重构全息表面：未来无线网络的全面综述",
       "author": "Jalal Jalali",
       "paper_id": "2612.12230v1",
       "paper_url": "http://arxiv.org/abs/2612.12230v1"
@@ -2197,7 +2197,7 @@
     "2612.26495": {
       "date": "2026-12-16",
       "title_en": "Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing",
-      "title_cn": "针对恶意RIS欺骗的物理层认证条件式ACGAN",
+      "title_cn": "用于抵御恶意RIS欺骗的物理层认证条件ACGAN",
       "author": "Amira Bendaimi",
       "paper_id": "2612.26495v1",
       "paper_url": "http://arxiv.org/abs/2612.26495v1"
@@ -2205,7 +2205,7 @@
     "2612.27685": {
       "date": "2026-12-17",
       "title_en": "Foldable Reconfigurable Intelligent Surface for Full-Space Beamforming",
-      "title_cn": "用于全空间波束赋形的可折叠可重构智能表面",
+      "title_cn": "用于全空间波束赋形的折叠式可重构智能超表面",
       "author": "Ye Yuan",
       "paper_id": "2612.27685v1",
       "paper_url": "http://arxiv.org/abs/2612.27685v1"
@@ -2213,7 +2213,7 @@
     "2612.27137": {
       "date": "2026-12-16",
       "title_en": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
-      "title_cn": "水声可重构智能表面：实用建模、工作范围与优化——教程",
+      "title_cn": "水声可重构智能超表面：实用建模、工作范围与优化——教程",
       "author": "Robert Antwi",
       "paper_id": "2612.27137v1",
       "paper_url": "http://arxiv.org/abs/2612.27137v1"
@@ -2221,7 +2221,7 @@
     "2612.27306": {
       "date": "2026-12-16",
       "title_en": "Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks",
-      "title_cn": "多RIS辅助的集成传感与通信网络性能分析",
+      "title_cn": "多RIS辅助的集成sensing与通信网络性能分析",
       "author": "Ran Tao",
       "paper_id": "2612.27306v1",
       "paper_url": "http://arxiv.org/abs/2612.27306v1"
@@ -2237,7 +2237,7 @@
     "2612.29941": {
       "date": "2026-12-18",
       "title_en": "Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach",
-      "title_cn": "液体天线系统与有源RIS能否辅助SWIPT？一种联合优化方法",
+      "title_cn": "流体天线系统与主动RIS能协助SWIPT吗？一种联合优化方法",
       "author": "Zhenguan Wu",
       "paper_id": "2612.29941v1",
       "paper_url": "http://arxiv.org/abs/2612.29941v1"
@@ -2245,7 +2245,7 @@
     "2612.36076": {
       "date": "2026-12-22",
       "title_en": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
-      "title_cn": "基于可重构智能表面的防碰撞免授权近场定位",
+      "title_cn": "结合可重构智能超表面的防冲突免授权近场定位",
       "author": "Tahmid Zaman Tahi",
       "paper_id": "2612.36076v1",
       "paper_url": "http://arxiv.org/abs/2612.36076v1"
@@ -2261,7 +2261,7 @@
     "2612.34672": {
       "date": "2026-12-21",
       "title_en": "Cloud-Aware RIS-Assisted Coordinated FSO-RF Satellite Connectivity: Feasibility and Network Optimization",
-      "title_cn": "云感知的RIS辅助协作FSO-RF卫星连通性：可行性与网络优化",
+      "title_cn": "云感知RIS辅助的协调FSO-RF卫星连通性：可行性与网络优化",
       "author": "Yishan Tan",
       "paper_id": "2612.34672v1",
       "paper_url": "http://arxiv.org/abs/2612.34672v1"
@@ -2269,7 +2269,7 @@
     "2612.41382": {
       "date": "2026-12-24",
       "title_en": "Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach",
-      "title_cn": "电磁干扰与RIS间反射下的多BD-RIS优化：一种深度展开方法",
+      "title_cn": "电磁干扰与RIS间反射下多BD-RIS优化：深度展开方法",
       "author": "Ishan Rangajith Koralege",
       "paper_id": "2612.41382v1",
       "paper_url": "http://arxiv.org/abs/2612.41382v1"
@@ -2277,7 +2277,7 @@
     "2612.40393": {
       "date": "2026-12-24",
       "title_en": "NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges",
-      "title_cn": "NeuroCIM：神经形态控制智能超表面：架构、设计与研究挑战",
+      "title_cn": "NeuroCIM - 神经形态控制智能超表面：架构、设计与研究挑战",
       "author": "Aris Karampelas Timotijevic",
       "paper_id": "2612.40393v1",
       "paper_url": "http://arxiv.org/abs/2612.40393v1"
@@ -2285,7 +2285,7 @@
     "2612.40154": {
       "date": "2026-12-24",
       "title_en": "Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS",
-      "title_cn": "多功能RIS增强的模式分集分布式近场传感与通信",
+      "title_cn": "多功能RIS增强的模式分集去中心化近场感知与通信",
       "author": "Xiao Zheng",
       "paper_id": "2612.40154v1",
       "paper_url": "http://arxiv.org/abs/2612.40154v1"
@@ -2293,7 +2293,7 @@
     "2612.43338": {
       "date": "2026-12-27",
       "title_en": "Beyond-Diagonal RIS Aided OFDM: Circuit-Level Optimization under Frequency-Coupling Response",
-      "title_cn": "超对角RIS辅助的OFDM：频耦合响应下的电路级优化",
+      "title_cn": "超对角RIS辅助的OFDM：频率耦合响应下的电路级优化",
       "author": "Ye Yuan",
       "paper_id": "2612.43338v1",
       "paper_url": "http://arxiv.org/abs/2612.43338v1"
@@ -2301,7 +2301,7 @@
     "2612.43318": {
       "date": "2026-12-27",
       "title_en": "Joint Integer Ambiguity Resolution and RIS Path Association for Carrier-Phase Positioning",
-      "title_cn": "载波相位定位的整周模糊度解算与RIS路径关联",
+      "title_cn": "载波相位定位的整周模糊度解算与RIS路径关联联合优化的研究",
       "author": "Navid Najafi",
       "paper_id": "2612.43318v1",
       "paper_url": "http://arxiv.org/abs/2612.43318v1"
@@ -2309,10 +2309,42 @@
     "2612.41983": {
       "date": "2026-12-25",
       "title_en": "Environment-Aware Deployment of Interference-Reduction RISs for Indoor Dense Networks",
-      "title_cn": "室内密集网络中抗干扰RIS的环境感知部署",
+      "title_cn": "室内密集网络中降扰RIS的环境感知部署",
       "author": "Wenji Xi",
       "paper_id": "2612.41983v1",
       "paper_url": "http://arxiv.org/abs/2612.41983v1"
+    },
+    "2612.46191": {
+      "date": "2026-12-29",
+      "title_en": "Constructive Interference Precoding for SIM-Assisted Multiuser SWIPT Systems",
+      "title_cn": "面向SIM辅助的多用户SWIPT系统的相长干扰预编码",
+      "author": "Shuzhen Yuan",
+      "paper_id": "2612.46191v1",
+      "paper_url": "http://arxiv.org/abs/2612.46191v1"
+    },
+    "2612.45456": {
+      "date": "2026-12-28",
+      "title_en": "STAR-FIM: Simultaneously Transmitting and Reflecting Flexible Intelligent Metasurfaces for Wireless Communications",
+      "title_cn": "STAR-FIM：用于无线通信的同时透射反射柔性智能超表面",
+      "author": "Masoud Rahimi",
+      "paper_id": "2612.45456v1",
+      "paper_url": "http://arxiv.org/abs/2612.45456v1"
+    },
+    "2612.44520": {
+      "date": "2026-12-28",
+      "title_en": "RIS vs. Relay: A DRL-Based Comparison for ISAC Systems",
+      "title_cn": "RIS与中继：ISAC系统中基于深度强化学习的性能比较",
+      "author": "Hamidreza Hojjati",
+      "paper_id": "2612.44520v1",
+      "paper_url": "http://arxiv.org/abs/2612.44520v1"
+    },
+    "2612.44422": {
+      "date": "2026-12-28",
+      "title_en": "Liquid-Metal Reconfigurable Intelligent Surfaces With Per-Element 2-D Beam Steering: A Full-Wave-Informed 3GPP System-Level Evaluation",
+      "title_cn": "具有单元级二维波束赋形的液态金属可重构智能超表面：全波引导的3GPP系统级评估",
+      "author": "Spyros Lavdas",
+      "paper_id": "2612.44422v1",
+      "paper_url": "http://arxiv.org/abs/2612.44422v1"
     }
   }
 }

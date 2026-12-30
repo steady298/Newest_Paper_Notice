@@ -1,6 +1,6 @@
 # 曲面RIS 论文追踪
 
-**最后更新**: 2026年12月29日
+**最后更新**: 2026年12月30日
 
 本文档自动追踪 arXiv 上关于曲面RIS相关领域的最新论文。
 
@@ -33,38 +33,42 @@
 
 ## RIS
 
-**总计**: 285 篇论文
+**总计**: 289 篇论文
 
 ### 2026年12月
 
 | 发布日期 | 论文标题 | 第一作者 | PDF链接 |
 |:--------|:---------|:---------|:--------|
-|2026-12-27|[Beyond-Diagonal RIS Aided OFDM: Circuit-Level Optimization under Frequency-Coupling Response](http://arxiv.org/abs/2612.43338v1)<br/>*超对角RIS辅助的OFDM：频耦合响应下的电路级优化*|Ye Yuan et.al.|[2612.43338v1](http://arxiv.org/abs/2612.43338v1)|
-|2026-12-27|[Joint Integer Ambiguity Resolution and RIS Path Association for Carrier-Phase Positioning](http://arxiv.org/abs/2612.43318v1)<br/>*载波相位定位的整周模糊度解算与RIS路径关联*|Navid Najafi et.al.|[2612.43318v1](http://arxiv.org/abs/2612.43318v1)|
-|2026-12-25|[Environment-Aware Deployment of Interference-Reduction RISs for Indoor Dense Networks](http://arxiv.org/abs/2612.41983v1)<br/>*室内密集网络中抗干扰RIS的环境感知部署*|Wenji Xi et.al.|[2612.41983v1](http://arxiv.org/abs/2612.41983v1)|
-|2026-12-24|[Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach](http://arxiv.org/abs/2612.41382v1)<br/>*电磁干扰与RIS间反射下的多BD-RIS优化：一种深度展开方法*|Ishan Rangajith Koralege et.al.|[2612.41382v1](http://arxiv.org/abs/2612.41382v1)|
-|2026-12-24|[NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges](http://arxiv.org/abs/2612.40393v1)<br/>*NeuroCIM：神经形态控制智能超表面：架构、设计与研究挑战*|Aris Karampelas Timotijevic et.al.|[2612.40393v1](http://arxiv.org/abs/2612.40393v1)|
-|2026-12-24|[Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS](http://arxiv.org/abs/2612.40154v1)<br/>*多功能RIS增强的模式分集分布式近场传感与通信*|Xiao Zheng et.al.|[2612.40154v1](http://arxiv.org/abs/2612.40154v1)|
-|2026-12-22|[Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces](http://arxiv.org/abs/2612.36076v1)<br/>*基于可重构智能表面的防碰撞免授权近场定位*|Tahmid Zaman Tahi et.al.|[2612.36076v1](http://arxiv.org/abs/2612.36076v1)|
+|2026-12-29|[Constructive Interference Precoding for SIM-Assisted Multiuser SWIPT Systems](http://arxiv.org/abs/2612.46191v1)<br/>*面向SIM辅助的多用户SWIPT系统的相长干扰预编码*|Shuzhen Yuan et.al.|[2612.46191v1](http://arxiv.org/abs/2612.46191v1)|
+|2026-12-28|[STAR-FIM: Simultaneously Transmitting and Reflecting Flexible Intelligent Metasurfaces for Wireless Communications](http://arxiv.org/abs/2612.45456v1)<br/>*STAR-FIM：用于无线通信的同时透射反射柔性智能超表面*|Masoud Rahimi et.al.|[2612.45456v1](http://arxiv.org/abs/2612.45456v1)|
+|2026-12-28|[RIS vs. Relay: A DRL-Based Comparison for ISAC Systems](http://arxiv.org/abs/2612.44520v1)<br/>*RIS与中继：ISAC系统中基于深度强化学习的性能比较*|Hamidreza Hojjati et.al.|[2612.44520v1](http://arxiv.org/abs/2612.44520v1)|
+|2026-12-28|[Liquid-Metal Reconfigurable Intelligent Surfaces With Per-Element 2-D Beam Steering: A Full-Wave-Informed 3GPP System-Level Evaluation](http://arxiv.org/abs/2612.44422v1)<br/>*具有单元级二维波束赋形的液态金属可重构智能超表面：全波引导的3GPP系统级评估*|Spyros Lavdas et.al.|[2612.44422v1](http://arxiv.org/abs/2612.44422v1)|
+|2026-12-27|[Beyond-Diagonal RIS Aided OFDM: Circuit-Level Optimization under Frequency-Coupling Response](http://arxiv.org/abs/2612.43338v1)<br/>*超对角RIS辅助的OFDM：频率耦合响应下的电路级优化*|Ye Yuan et.al.|[2612.43338v1](http://arxiv.org/abs/2612.43338v1)|
+|2026-12-27|[Joint Integer Ambiguity Resolution and RIS Path Association for Carrier-Phase Positioning](http://arxiv.org/abs/2612.43318v1)<br/>*载波相位定位的整周模糊度解算与RIS路径关联联合优化的研究*|Navid Najafi et.al.|[2612.43318v1](http://arxiv.org/abs/2612.43318v1)|
+|2026-12-25|[Environment-Aware Deployment of Interference-Reduction RISs for Indoor Dense Networks](http://arxiv.org/abs/2612.41983v1)<br/>*室内密集网络中降扰RIS的环境感知部署*|Wenji Xi et.al.|[2612.41983v1](http://arxiv.org/abs/2612.41983v1)|
+|2026-12-24|[Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach](http://arxiv.org/abs/2612.41382v1)<br/>*电磁干扰与RIS间反射下多BD-RIS优化：深度展开方法*|Ishan Rangajith Koralege et.al.|[2612.41382v1](http://arxiv.org/abs/2612.41382v1)|
+|2026-12-24|[NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges](http://arxiv.org/abs/2612.40393v1)<br/>*NeuroCIM - 神经形态控制智能超表面：架构、设计与研究挑战*|Aris Karampelas Timotijevic et.al.|[2612.40393v1](http://arxiv.org/abs/2612.40393v1)|
+|2026-12-24|[Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS](http://arxiv.org/abs/2612.40154v1)<br/>*多功能RIS增强的模式分集去中心化近场感知与通信*|Xiao Zheng et.al.|[2612.40154v1](http://arxiv.org/abs/2612.40154v1)|
+|2026-12-22|[Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces](http://arxiv.org/abs/2612.36076v1)<br/>*结合可重构智能超表面的防冲突免授权近场定位*|Tahmid Zaman Tahi et.al.|[2612.36076v1](http://arxiv.org/abs/2612.36076v1)|
 |2026-12-21|[Space-Wave-to-Surface-Wave Coupling for Conformal Wave Transport: Part II - Physical Realization and Experimental Validation](http://arxiv.org/abs/2612.35251v1)<br/>*共形波传输的空间波到表面波耦合：第二部分——物理实现与实验验证*|Shaofan Xu et.al.|[2612.35251v1](http://arxiv.org/abs/2612.35251v1)|
-|2026-12-21|[Cloud-Aware RIS-Assisted Coordinated FSO-RF Satellite Connectivity: Feasibility and Network Optimization](http://arxiv.org/abs/2612.34672v1)<br/>*云感知的RIS辅助协作FSO-RF卫星连通性：可行性与网络优化*|Yishan Tan et.al.|[2612.34672v1](http://arxiv.org/abs/2612.34672v1)|
+|2026-12-21|[Cloud-Aware RIS-Assisted Coordinated FSO-RF Satellite Connectivity: Feasibility and Network Optimization](http://arxiv.org/abs/2612.34672v1)<br/>*云感知RIS辅助的协调FSO-RF卫星连通性：可行性与网络优化*|Yishan Tan et.al.|[2612.34672v1](http://arxiv.org/abs/2612.34672v1)|
 |2026-12-20|[Satellite-Direct-to-Smartphone Connectivity: Evolution, Enablers, and Agentic-AI Orchestration](http://arxiv.org/abs/2612.33698v1)<br/>*卫星直接连通智能手机：演进、赋能技术与智能体AI编排*|Afsoon Alidadi Shamsabadi et.al.|[2612.33698v1](http://arxiv.org/abs/2612.33698v1)|
-|2026-12-18|[Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach](http://arxiv.org/abs/2612.29941v1)<br/>*液体天线系统与有源RIS能否辅助SWIPT？一种联合优化方法*|Zhenguan Wu et.al.|[2612.29941v1](http://arxiv.org/abs/2612.29941v1)|
-|2026-12-17|[Foldable Reconfigurable Intelligent Surface for Full-Space Beamforming](http://arxiv.org/abs/2612.27685v1)<br/>*用于全空间波束赋形的可折叠可重构智能表面*|Ye Yuan et.al.|[2612.27685v1](http://arxiv.org/abs/2612.27685v1)|
-|2026-12-16|[Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing](http://arxiv.org/abs/2612.26495v1)<br/>*针对恶意RIS欺骗的物理层认证条件式ACGAN*|Amira Bendaimi et.al.|[2612.26495v1](http://arxiv.org/abs/2612.26495v1)|
-|2026-12-16|[Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial](http://arxiv.org/abs/2612.27137v1)<br/>*水声可重构智能表面：实用建模、工作范围与优化——教程*|Robert Antwi et.al.|[2612.27137v1](http://arxiv.org/abs/2612.27137v1)|
-|2026-12-16|[Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks](http://arxiv.org/abs/2612.27306v1)<br/>*多RIS辅助的集成传感与通信网络性能分析*|Ran Tao et.al.|[2612.27306v1](http://arxiv.org/abs/2612.27306v1)|
-|2026-12-14|[Cramér-Rao Bound-Aware Deformation Optimization for Flexible Intelligent Metasurfaces in Integrated Sensing and Communications](http://arxiv.org/abs/2612.22213v2)<br/>*集成传感与通信中面向克拉美-罗界感知形变优化的柔性智能超表面*|Pedro H. C. de Souza et.al.|[2612.22213v2](http://arxiv.org/abs/2612.22213v2)|
+|2026-12-18|[Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach](http://arxiv.org/abs/2612.29941v1)<br/>*流体天线系统与主动RIS能协助SWIPT吗？一种联合优化方法*|Zhenguan Wu et.al.|[2612.29941v1](http://arxiv.org/abs/2612.29941v1)|
+|2026-12-17|[Foldable Reconfigurable Intelligent Surface for Full-Space Beamforming](http://arxiv.org/abs/2612.27685v1)<br/>*用于全空间波束赋形的折叠式可重构智能超表面*|Ye Yuan et.al.|[2612.27685v1](http://arxiv.org/abs/2612.27685v1)|
+|2026-12-16|[Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing](http://arxiv.org/abs/2612.26495v1)<br/>*用于抵御恶意RIS欺骗的物理层认证条件ACGAN*|Amira Bendaimi et.al.|[2612.26495v1](http://arxiv.org/abs/2612.26495v1)|
+|2026-12-16|[Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial](http://arxiv.org/abs/2612.27137v1)<br/>*水声可重构智能超表面：实用建模、工作范围与优化——教程*|Robert Antwi et.al.|[2612.27137v1](http://arxiv.org/abs/2612.27137v1)|
+|2026-12-16|[Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks](http://arxiv.org/abs/2612.27306v1)<br/>*多RIS辅助的集成sensing与通信网络性能分析*|Ran Tao et.al.|[2612.27306v1](http://arxiv.org/abs/2612.27306v1)|
+|2026-12-14|[Cramér-Rao Bound-Aware Deformation Optimization for Flexible Intelligent Metasurfaces in Integrated Sensing and Communications](http://arxiv.org/abs/2612.22213v2)<br/>*集成感知与通信中面向克拉美-罗界感知的柔性智能超表面形变优化*|Pedro H. C. de Souza et.al.|[2612.22213v2](http://arxiv.org/abs/2612.22213v2)|
 |2026-12-14|[Information capacity of bounded electromagnetic environments from Maxwell's equations](http://arxiv.org/abs/2612.21434v1)<br/>*从麦克斯韦方程组看有界电磁环境的信息容量*|Jie Zhang et.al.|[2612.21434v1](http://arxiv.org/abs/2612.21434v1)|
 |2026-12-13|[Energy-Efficient LEO Satellite-RIS Communications via Joint DoA Tracking and Eclipse-Aware Control](http://arxiv.org/abs/2612.20997v1)<br/>*通过联合DoA跟踪和日食感知控制的节能低轨卫星-RIS通信*|Keyvan Aghababaiyan et.al.|[2612.20997v1](http://arxiv.org/abs/2612.20997v1)|
-|2026-12-09|[On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation](http://arxiv.org/abs/2612.15405v1)<br/>*关于RIS辅助空中神经网络计算的物理可模拟性*|Mohamed Seif et.al.|[2612.15405v1](http://arxiv.org/abs/2612.15405v1)|
-|2026-12-08|[From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks](http://arxiv.org/abs/2612.12230v1)<br/>*从可重构智能表面到可重构全息表面：未来无线网络的全面综述*|Jalal Jalali et.al.|[2612.12230v1](http://arxiv.org/abs/2612.12230v1)|
-|2026-12-07|[DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks](http://arxiv.org/abs/2612.11640v1)<br/>*CoMP网络中联合无人机轨迹、有源RIS配置和功率控制的深度强化学习*|Muhammad Iqbal et.al.|[2612.11640v1](http://arxiv.org/abs/2612.11640v1)|
-|2026-12-07|[Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation](http://arxiv.org/abs/2612.10903v1)<br/>*用于可扩展毫米波RIS分配的生成式轨迹预测与关系图强化学习*|Martin Mark Zan et.al.|[2612.10903v1](http://arxiv.org/abs/2612.10903v1)|
-|2026-12-06|[Quantum XL-MIMO With RIS-Synthesized Local Oscillators for Near-Field Range-Angle ISAC](http://arxiv.org/abs/2612.09788v1)<br/>*采用RIS合成本振用于近场距离-角度ISAC的量子XL-MIMO*|Muhammad Shoaib Ayub et.al.|[2612.09788v1](http://arxiv.org/abs/2612.09788v1)|
+|2026-12-09|[On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation](http://arxiv.org/abs/2612.15405v1)<br/>*论RIS辅助的空中神经网络计算的物理可模拟性*|Mohamed Seif et.al.|[2612.15405v1](http://arxiv.org/abs/2612.15405v1)|
+|2026-12-08|[From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks](http://arxiv.org/abs/2612.12230v1)<br/>*从可重构智能超表面到可重构全息表面：未来无线网络的全面综述*|Jalal Jalali et.al.|[2612.12230v1](http://arxiv.org/abs/2612.12230v1)|
+|2026-12-07|[DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks](http://arxiv.org/abs/2612.11640v1)<br/>*CoMP网络中联合UAV轨迹、主动RIS配置与功率控制的深度强化学习*|Muhammad Iqbal et.al.|[2612.11640v1](http://arxiv.org/abs/2612.11640v1)|
+|2026-12-07|[Generative Trajectory Forecasting and Relational Graph Reinforcement Learning for Scalable mmWave RIS Allocation](http://arxiv.org/abs/2612.10903v1)<br/>*可扩展毫米波RIS分配的生成式轨迹预测与关系图强化学习*|Martin Mark Zan et.al.|[2612.10903v1](http://arxiv.org/abs/2612.10903v1)|
+|2026-12-06|[Quantum XL-MIMO With RIS-Synthesized Local Oscillators for Near-Field Range-Angle ISAC](http://arxiv.org/abs/2612.09788v1)<br/>*采用RIS合成本振用于近场距离-角度ISAC的量子超大规模MIMO*|Muhammad Shoaib Ayub et.al.|[2612.09788v1](http://arxiv.org/abs/2612.09788v1)|
 |2026-12-06|[Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation](http://arxiv.org/abs/2612.09623v1)<br/>*面向无线通信的可扩展基于分解的量子优化：算法与评估*|Gan Zheng et.al.|[2612.09623v1](http://arxiv.org/abs/2612.09623v1)|
-|2026-12-05|[Joint TDoA/RSS Localization With Multiple RISs Under Gain Uncertainty](http://arxiv.org/abs/2612.08820v1)<br/>*增益不确定性下基于多RIS的联合TDoA/RSS定位*|Parham Moshashaei et.al.|[2612.08820v1](http://arxiv.org/abs/2612.08820v1)|
-|2026-12-05|[Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink](http://arxiv.org/abs/2612.08709v1)<br/>*RIS辅助6G V2X侧链路的距离感知太赫兹频谱与多径调度*|Zisheng Gong et.al.|[2612.08709v1](http://arxiv.org/abs/2612.08709v1)|
+|2026-12-05|[Joint TDoA/RSS Localization With Multiple RISs Under Gain Uncertainty](http://arxiv.org/abs/2612.08820v1)<br/>*增益不确定性下基于多RIS的到达时间差/接收信号强度联合定位*|Parham Moshashaei et.al.|[2612.08820v1](http://arxiv.org/abs/2612.08820v1)|
+|2026-12-05|[Distance-Aware THz Spectrum and Multi-Path Scheduling for RIS-Assisted 6G V2X Sidelink](http://arxiv.org/abs/2612.08709v1)<br/>*RIS辅助6G V2X侧行链路的距离感知太赫兹频谱与多径调度*|Zisheng Gong et.al.|[2612.08709v1](http://arxiv.org/abs/2612.08709v1)|
 |2026-12-03|[LEO-Assisted UAV-RIS Networks for Resilient Post-Disaster FR3 Communications](http://arxiv.org/abs/2612.06062v1)<br/>*用于韧性灾后FR3通信的低轨卫星辅助无人机-RIS网络*|Muddasir Rahim. Irfan Azam et.al.|[2612.06062v1](http://arxiv.org/abs/2612.06062v1)|
 |2026-12-03|[On the Closed-Form (Un-)Solvability of RIS Capacity Optimization in MISO/SIMO](http://arxiv.org/abs/2612.05518v1)<br/>*关于MISO/SIMO中RIS容量优化闭式（无）解性的研究*|Juan Vidal Alegría et.al.|[2612.05518v1](http://arxiv.org/abs/2612.05518v1)|
 |2026-12-03|[Jack of All Trades, Master of What? When and Where RISs Prevail or Fail](http://arxiv.org/abs/2612.05366v1)<br/>*博多不精还是专精一行？RIS何时何地胜出或失效*|Aymen Khaleel et.al.|[2612.05366v1](http://arxiv.org/abs/2612.05366v1)|
