@@ -2101,7 +2101,7 @@
     "2612.11640": {
       "date": "2026-12-07",
       "title_en": "DRL for Joint UAV Trajectory, Active RIS Configuration, and Power Control in CoMP Networks",
-      "title_cn": "用于CoMP网络的无人机轨迹、主动RIS配置与功率控制联合优化的深度强化学习",
+      "title_cn": "联合无人机轨迹、主动RIS配置与功率控制的CoMP网络深度强化学习",
       "author": "Muhammad Iqbal",
       "paper_id": "2612.11640v1",
       "paper_url": "http://arxiv.org/abs/2612.11640v1"
@@ -2157,7 +2157,7 @@
     "2612.22213": {
       "date": "2026-12-14",
       "title_en": "Cramér-Rao Bound-Aware Deformation Optimization for Flexible Intelligent Metasurfaces in Integrated Sensing and Communications",
-      "title_cn": "面向集成传感与通信中柔性智能超表面的克拉美-罗界感知形变优化",
+      "title_cn": "满足克拉美-罗界约束的集成传感与通信中柔性智能超表面形变优化",
       "author": "Pedro H. C. de Souza",
       "paper_id": "2612.22213v2",
       "paper_url": "http://arxiv.org/abs/2612.22213v2"
@@ -2165,7 +2165,7 @@
     "2612.21434": {
       "date": "2026-12-14",
       "title_en": "Information capacity of bounded electromagnetic environments from Maxwell's equations",
-      "title_cn": "基于麦克斯韦方程组的有界电磁环境信息容量",
+      "title_cn": "从麦克斯韦方程组看有界电磁环境的信息容量",
       "author": "Jie Zhang",
       "paper_id": "2612.21434v1",
       "paper_url": "http://arxiv.org/abs/2612.21434v1"
@@ -2173,7 +2173,7 @@
     "2612.20997": {
       "date": "2026-12-13",
       "title_en": "Energy-Efficient LEO Satellite-RIS Communications via Joint DoA Tracking and Eclipse-Aware Control",
-      "title_cn": "通过联合到达方向跟踪与日食感知控制的节能低轨卫星-RIS通信",
+      "title_cn": "通过联合到达方向跟踪与日食感知控制的能效型低轨卫星-RIS通信",
       "author": "Keyvan Aghababaiyan",
       "paper_id": "2612.20997v1",
       "paper_url": "http://arxiv.org/abs/2612.20997v1"
@@ -2181,7 +2181,7 @@
     "2612.15405": {
       "date": "2026-12-09",
       "title_en": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
-      "title_cn": "关于RIS辅助的空中神经网络计算的物理可仿真性",
+      "title_cn": "论RIS辅助空中神经网络计算的物理可模拟性",
       "author": "Mohamed Seif",
       "paper_id": "2612.15405v1",
       "paper_url": "http://arxiv.org/abs/2612.15405v1"
@@ -2197,7 +2197,7 @@
     "2612.26495": {
       "date": "2026-12-16",
       "title_en": "Conditional ACGAN for Physical Layer Authentication Against Malicious RIS Spoofing",
-      "title_cn": "用于防御恶意RIS欺骗的物理层认证条件ACGAN",
+      "title_cn": "抵御恶意RIS欺骗的物理层认证条件ACGAN",
       "author": "Amira Bendaimi",
       "paper_id": "2612.26495v1",
       "paper_url": "http://arxiv.org/abs/2612.26495v1"
@@ -2205,7 +2205,7 @@
     "2612.27685": {
       "date": "2026-12-17",
       "title_en": "Foldable Reconfigurable Intelligent Surface for Full-Space Beamforming",
-      "title_cn": "用于全空间波束赋形的折叠式可重构智能超表面",
+      "title_cn": "用于全空间波束赋形的可折叠可重构智能超表面",
       "author": "Ye Yuan",
       "paper_id": "2612.27685v1",
       "paper_url": "http://arxiv.org/abs/2612.27685v1"
@@ -2213,7 +2213,7 @@
     "2612.27137": {
       "date": "2026-12-16",
       "title_en": "Underwater Acoustic Reconfigurable Intelligent Surfaces: Practical Modeling, Operating Ranges,and Optimization-A Tutorial",
-      "title_cn": "水声可重构智能超表面：实用建模、工作范围与优化教程",
+      "title_cn": "水声可重构智能超表面：实用建模、工作范围与优化——一篇入门教程",
       "author": "Robert Antwi",
       "paper_id": "2612.27137v1",
       "paper_url": "http://arxiv.org/abs/2612.27137v1"
@@ -2237,7 +2237,7 @@
     "2612.29941": {
       "date": "2026-12-18",
       "title_en": "Can Fluid Antenna Systems and Active RIS Assist SWIPT? A Joint Optimization Approach",
-      "title_cn": "流体天线系统与主动RIS能否辅助无线携能通信？一种联合优化方法",
+      "title_cn": "流体天线系统与主动RIS能辅助无线电能与信息同传吗？一种联合优化方法",
       "author": "Zhenguan Wu",
       "paper_id": "2612.29941v1",
       "paper_url": "http://arxiv.org/abs/2612.29941v1"
@@ -2245,7 +2245,7 @@
     "2612.36076": {
       "date": "2026-12-22",
       "title_en": "Collision-Aware Grant-Free Near-Field Localization with Reconfigurable Intelligent Surfaces",
-      "title_cn": "具备防碰撞能力的无授权可重构智能超表面近场定位",
+      "title_cn": "具备防碰撞感知、利用可重构智能超表面的无授权近场定位",
       "author": "Tahmid Zaman Tahi",
       "paper_id": "2612.36076v1",
       "paper_url": "http://arxiv.org/abs/2612.36076v1"
@@ -2261,7 +2261,7 @@
     "2612.34672": {
       "date": "2026-12-21",
       "title_en": "Cloud-Aware RIS-Assisted Coordinated FSO-RF Satellite Connectivity: Feasibility and Network Optimization",
-      "title_cn": "云感知RIS辅助的协调FSO-RF卫星连接：可行性与网络优化",
+      "title_cn": "云感知RIS辅助的FSO-RF协同卫星连通性：可行性与网络优化",
       "author": "Yishan Tan",
       "paper_id": "2612.34672v1",
       "paper_url": "http://arxiv.org/abs/2612.34672v1"
@@ -2269,7 +2269,7 @@
     "2612.41382": {
       "date": "2026-12-24",
       "title_en": "Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach",
-      "title_cn": "电磁干扰与RIS间反射下的多BD-RIS优化：一种深度展开方法",
+      "title_cn": "电磁干扰与RIS间反射下多超对角RIS优化：深度展开方法",
       "author": "Ishan Rangajith Koralege",
       "paper_id": "2612.41382v1",
       "paper_url": "http://arxiv.org/abs/2612.41382v1"
@@ -2277,7 +2277,7 @@
     "2612.40393": {
       "date": "2026-12-24",
       "title_en": "NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges",
-      "title_cn": "NeuroCIM——神经形态控制智能超表面：架构、设计与研究挑战",
+      "title_cn": "NeuroCIM：神经形态控制智能超表面——架构、设计与研究挑战",
       "author": "Aris Karampelas Timotijevic",
       "paper_id": "2612.40393v1",
       "paper_url": "http://arxiv.org/abs/2612.40393v1"
@@ -2285,7 +2285,7 @@
     "2612.40154": {
       "date": "2026-12-24",
       "title_en": "Mode-Diversity Enhanced Decentralized Near-Field Sensing and Communications with Multi-Functional RIS",
-      "title_cn": "多功能RIS增强的多样化模式去中心化近场传感与通信",
+      "title_cn": "多功能RIS增强的模分集解耦近场传感与通信",
       "author": "Xiao Zheng",
       "paper_id": "2612.40154v1",
       "paper_url": "http://arxiv.org/abs/2612.40154v1"
@@ -2301,7 +2301,7 @@
     "2612.43318": {
       "date": "2026-12-27",
       "title_en": "Joint Integer Ambiguity Resolution and RIS Path Association for Carrier-Phase Positioning",
-      "title_cn": "面向载波相位定位的整周模糊度解算与RIS路径关联",
+      "title_cn": "载波相位定位中的整周模糊度解算与RIS路径关联联合优化",
       "author": "Navid Najafi",
       "paper_id": "2612.43318v1",
       "paper_url": "http://arxiv.org/abs/2612.43318v1"
@@ -2317,7 +2317,7 @@
     "2612.46191": {
       "date": "2026-12-29",
       "title_en": "Constructive Interference Precoding for SIM-Assisted Multiuser SWIPT Systems",
-      "title_cn": "索引调制辅助的多用户无线携能通信系统相长干扰预编码",
+      "title_cn": "索引调制辅助多用户无线电能与信息同传系统的相长干扰预编码",
       "author": "Shuzhen Yuan",
       "paper_id": "2612.46191v1",
       "paper_url": "http://arxiv.org/abs/2612.46191v1"
@@ -2333,7 +2333,7 @@
     "2612.44520": {
       "date": "2026-12-28",
       "title_en": "RIS vs. Relay: A DRL-Based Comparison for ISAC Systems",
-      "title_cn": "RIS与中继：面向ISAC系统的深度强化学习性能对比",
+      "title_cn": "RIS与中继：面向ISAC系统的深度强化学习对比研究",
       "author": "Hamidreza Hojjati",
       "paper_id": "2612.44520v1",
       "paper_url": "http://arxiv.org/abs/2612.44520v1"
@@ -2341,7 +2341,7 @@
     "2612.44422": {
       "date": "2026-12-28",
       "title_en": "Liquid-Metal Reconfigurable Intelligent Surfaces With Per-Element 2-D Beam Steering: A Full-Wave-Informed 3GPP System-Level Evaluation",
-      "title_cn": "具备单元级二维波束赋形的液态金属可重构智能超表面：全波引导的3GPP系统级评估",
+      "title_cn": "具备逐单元二维波束赋形的液态金属可重构智能超表面：基于全波感知的3GPP系统级评估",
       "author": "Spyros Lavdas",
       "paper_id": "2612.44422v1",
       "paper_url": "http://arxiv.org/abs/2612.44422v1"
@@ -2349,10 +2349,18 @@
     "2612.48397": {
       "date": "2026-12-30",
       "title_en": "Confidence Gated LLM Scheduling With Estimated Digital Twins for RIS Assisted LEO Downlinks",
-      "title_cn": "面向RIS辅助低轨卫星下行链路的估计数字孪生置信度门控大模型调度",
+      "title_cn": "RIS辅助低轨卫星下行链路中结合估计数字孪生的置信度门控大模型调度",
       "author": "Fitsum Debebe Tilahun",
       "paper_id": "2612.48397v1",
       "paper_url": "http://arxiv.org/abs/2612.48397v1"
+    },
+    "2612.50222": {
+      "date": "2026-12-31",
+      "title_en": "BER-Driven Power and RIS Element Allocation for Secure Two-User Transmission with Artificial Noise",
+      "title_cn": "基于误码率驱动的人工噪声安全双用户传输功率与RIS单元分配",
+      "author": "Mustafa Furkan Beker",
+      "paper_id": "2612.50222v1",
+      "paper_url": "http://arxiv.org/abs/2612.50222v1"
     }
   }
 }
